@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+     Licensed Materials - Property of IBM
+     IBM Product Name: 5725I02
+     © Copyright IBM Corp. 2005, 2015
+     U.S. Government Users Restricted Rights: Use, duplication or disclosure
+     restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<taglib xmlns="http://java.sun.com/xml/ns/javaee"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-jsptaglibrary_2_1.xsd"
+	version="2.1">
+	<tlib-version>1.0</tlib-version>
+	<short-name>function</short-name>
+	<uri>http://tagutils</uri>
+	<function>
+		<name>instanceOf</name>
+		<function-class>com.varicent.core.tag.TagUtils</function-class>
+		<function-signature>boolean instanceOf(java.lang.Object,
+			java.lang.String)</function-signature>
+	</function>
+</taglib>

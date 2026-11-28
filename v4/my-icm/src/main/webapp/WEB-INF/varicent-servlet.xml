@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+	Licensed Materials - Property of IBM
+	IBM Product Name: 5725I02
+	© Copyright IBM Corp. 2005, 2015
+	U.S. Government Users Restricted Rights: Use, duplication or disclosure
+	restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:mvc="http://www.springframework.org/schema/mvc"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/mvc http://www.springframework.org/schema/mvc/spring-mvc-4.0.xsd
+						http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+						http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-4.0.xsd">
+
+	<mvc:annotation-driven />
+	<context:component-scan base-package="com.varicent">
+		<context:exclude-filter type="annotation"
+			expression="org.springframework.transaction.annotation.Transactional" />
+	</context:component-scan>
+
+	<bean class="com.varicent.core.ajax.MVCConfigurationPostProcessor" />
+
+	<mvc:interceptors>
+		<!-- REST API does not need the post-processing done by our
+		ContextInterceptor -->
+		<mvc:interceptor>
+			<mvc:mapping path="/**" />
+			<!-- Reading a constant with SPEL is probably the easiest, since we
+			do not have access to our variables from 
+  			 the security.properties file, as they are in a different Spring context. -->
+			<mvc:exclude-mapping
+				path="/#{T(com.varicent.core.Constants).API_VERSION_PATH_COMPONENT}/**" />
+			<ref bean="contextInterceptor" />
+		</mvc:interceptor>
+
+		<mvc:interceptor>
+			<mvc:mapping
+				path="/#{T(com.varicent.core.Constants).API_VERSION_PATH_COMPONENT}/**" />
+			<ref bean="cachingContextInterceptor" />
+		</mvc:interceptor>
+
+		<ref bean="localeChangeInterceptor" />
+		<ref bean="webStatusInterceptor" />
+		<mvc:interceptor>
+			<mvc:mapping path="/dataedit/add.do" />
+			<mvc:mapping path="/dataedit/edit.do" />
+			<mvc:mapping path="/ledger/adjustment.html" />
+			<ref bean="globalLockInterceptor" />
+		</mvc:interceptor>
+	</mvc:interceptors>
+
+	<bean id="exceptionResolver"
+		class="com.varicent.errors.web.CustomExceptionResolver">
+		<property name="defaultErrorView" value="errors/internal" />
+		<property name="warnLogCategory"
+			value="com.varicent.errors.web.CustomExceptionResolver" />
+	</bean>
+
+	<bean id="viewResolverOne"
+		class="org.springframework.web.servlet.view.BeanNameViewResolver">
+		<property name="order" value="1" />
+	</bean>
+
+	<bean id="viewResolverTwo"
+		class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+		<property name="order" value="2" />
+		<property name="prefix" value="/WEB-INF/jsp/" />
+		<property name="suffix" value=".jsp" />
+		<property name="viewClass"
+			value="org.springframework.web.servlet.view.JstlView" />
+	</bean>
+
+	<bean id="multipartResolver"
+		class="org.springframework.web.multipart.commons.CommonsMultipartResolver">
+		<property name="maxUploadSize" value="5242880" />
+	</bean>
+
+	<bean id="localeResolver"
+		class="org.springframework.web.servlet.i18n.CookieLocaleResolver" />
+	<bean id="localeChangeInterceptor"
+		class="org.springframework.web.servlet.i18n.LocaleChangeInterceptor" />
+
+</beans>

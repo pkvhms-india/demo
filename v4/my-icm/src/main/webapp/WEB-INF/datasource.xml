@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+	Licensed Materials - Property of IBM
+	IBM Product Name: 5725I02
+	© Copyright IBM Corp. 2005, 2015
+	U.S. Government Users Restricted Rights: Use, duplication or disclosure
+	restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xmlns:tx="http://www.springframework.org/schema/tx"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.2.xsd
+						http://www.springframework.org/schema/tx http://www.springframework.org/schema/tx/spring-tx-3.2.xsd
+						http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee-3.2.xsd">
+
+	<!-- Configure SQL syntax -->
+	<bean id="database" class="com.varicent.core.database.Database">
+		<constructor-arg value="${jdbc.productName}" />
+		<constructor-arg value="${jdbc.url}" />
+	</bean>
+
+	<!-- Begin pooling datasource -->
+	<bean id="dataSource" class="com.mchange.v2.c3p0.ComboPooledDataSource"
+		destroy-method="close">
+		<property name="driverClass" value="${jdbc.driverClassName}" />
+		<property name="jdbcUrl" value="${jdbc.url}" />
+		<property name="user" value="${jdbc.username}" />
+		<property name="password" value="${jdbc.password}" />
+		<!-- Connection Pooling Configuration -->
+		<property name="acquireIncrement" value="5" />
+		<property name="acquireRetryAttempts" value="3" />
+		<property name="acquireRetryDelay" value="5000" />
+		<property name="minPoolSize" value="10" />
+		<property name="maxPoolSize" value="100" />
+		<property name="maxIdleTime" value="3600" />
+		<property name="maxIdleTimeExcessConnections" value="600" />
+		<property name="idleConnectionTestPeriod" value="1800" />
+		<property name="automaticTestTable" value="_WebConnectionTest" />
+	</bean>
+
+	<!-- End pooling datasource -->
+
+	<!-- Begin JNDI datasource -->
+	<!--<jee:jndi-lookup id="dataSource" jndi-name="varicent-jdbc" />-->
+	<!-- End JNDI datasource -->
+
+	<!-- Begin non-pooling datasource -->
+
+	<!-- 
+  <bean id="dataSource"
+	class="org.springframework.jdbc.datasource.DriverManagerDataSource"
+	destroy-method="close">
+    <property name="driverClassName" value="${jdbc.driverClassName}" />
+    <property name="url" value="${jdbc.url}" />
+    <property name="username" value="${jdbc.username}" />
+    <property name="password" value="${jdbc.password}" />
+  </bean>
+  -->
+
+	<!-- End non-pooling datasource -->
+
+	<!-- Transaction configuration -->
+	<tx:annotation-driven transaction-manager="transactionManager" />
+	<bean id="transactionManager"
+		class="org.springframework.jdbc.datasource.DataSourceTransactionManager">
+		<property name="dataSource" ref="dataSource" />
+	</bean>
+	<!-- Large object handler -->
+	<bean id="lobHandler"
+		class="org.springframework.jdbc.support.lob.DefaultLobHandler" />
+</beans>

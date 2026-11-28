@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+	Licensed Materials - Property of IBM
+	IBM Product Name: 5725I02
+	© Copyright IBM Corp. 2005, 2015
+	U.S. Government Users Restricted Rights: Use, duplication or disclosure
+	restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:task="http://www.springframework.org/schema/task"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+						http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-4.0.xsd
+						http://www.springframework.org/schema/task http://www.springframework.org/schema/task/spring-task-4.0.xsd">
+
+	<context:annotation-config />
+	<context:component-scan base-package="com.varicent" />
+
+	<!-- Property configuration -->
+	<!-- 
+  <bean id="envConfig"
+	class="org.jasypt.encryption.pbe.config.EnvironmentStringPBEConfig">
+    <property name="passwordEnvName" value="VARICENT_KEY" />
+  </bean>
+
+  <bean id="configEncryptor"
+	class="org.jasypt.encryption.pbe.StandardPBEStringEncryptor">
+    <property name="config" ref="envConfig" />
+  </bean>
+
+  <bean id="propertyConfigurer"
+	class="org.jasypt.spring.properties.EncryptablePropertyPlaceholderConfigurer">
+    <constructor-arg ref="configEncryptor" />
+-->
+
+	<bean id="propertyConfigurer"
+		class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+		<property name="locations">
+			<list>
+				<value>/WEB-INF/jdbc.properties</value>
+				<value>/WEB-INF/ldap.properties</value>
+				<value>/WEB-INF/mail.properties</value>
+				<value>/WEB-INF/saml.properties</value>
+				<value>/WEB-INF/spnego.properties</value>
+				<value>/WEB-INF/siteminder.properties</value>
+				<value>/WEB-INF/crmondemand.properties</value>
+				<value>/WEB-INF/reporting.properties</value>
+				<value>/WEB-INF/security.properties</value>
+			</list>
+		</property>
+	</bean>
+	<!-- i18n configuration -->
+	<bean id="messageSource"
+		class="org.springframework.context.support.ReloadableResourceBundleMessageSource">
+		<property name="basenames">
+			<list>
+				<value>/WEB-INF/classes/messages</value>
+			</list>
+		</property>
+		
+    	<property name="defaultEncoding" value="UTF-8"/>
+		<property name="fallbackToSystemLocale" value="false" />
+	</bean>
+	<!-- Mailer configuration -->
+	<!--<jee:jndi-lookup id="mailSession" jndi-name="varicent-mail" />-->
+	<bean id="mailSender"
+		class="org.springframework.mail.javamail.JavaMailSenderImpl">
+		<!--<property name="session" ref="mailSession" />-->
+		<property name="host" value="${mail.host}" />
+		<property name="port" value="${mail.port}" />
+		<property name="username" value="${mail.username}" />
+		<property name="password" value="${mail.password}" />
+		<property name="javaMailProperties">
+			<props>
+				<prop key="mail.smtp.auth">true</prop>
+			</props>
+		</property>
+	</bean>
+
+	<bean id="javaMailSender"
+		class="org.springframework.mail.javamail.JavaMailSenderImpl">
+		<!--<property name="session" ref="mailSession" />-->
+		<property name="host" value="${mail.host}" />
+		<property name="port" value="${mail.port}" />
+		<property name="username" value="${mail.username}" />
+		<property name="password" value="${mail.password}" />
+		<property name="javaMailProperties">
+			<props>
+				<prop key="mail.smtp.auth">true</prop>
+			</props>
+		</property>
+	</bean>
+
+	<bean id="mailer" class="com.varicent.core.mail.Mailer">
+		<property name="from" value="${mail.from}" />
+	</bean>
+
+	<!-- Users -->
+
+	<bean id="passwordEncoder"
+		class="org.springframework.security.authentication.encoding.ShaPasswordEncoder">
+		<property name="encodeHashAsBase64" value="true" />
+	</bean>
+
+
+	<!-- Reporting configuration -->
+	<bean class="com.varicent.reporting.domain.AggregateTransformationConfig">
+		<constructor-arg value="${reporting.aggregateTransformationRowLimit}" />
+	</bean>
+
+	<bean class="com.varicent.reporting.domain.ReportingConfigProperties">
+		<constructor-arg value="${reporting.querySourceFetchRowLimit}" />
+		<constructor-arg value="${reporting.exceptionShowReportInfo}" />
+	</bean>
+
+	<!--  General security configurations  -->
+	<bean class="com.varicent.security.domain.IFrameConfig">
+		<constructor-arg value="${security.AllowIFrame}" />
+	</bean>
+
+	<!-- SPM-31638: This can be used later to clean up expired OAuth tokens from
+	the database  -->
+	<!-- <task:scheduler id="icmTaskScheduler" pool-size="1" /> -->
+</beans>

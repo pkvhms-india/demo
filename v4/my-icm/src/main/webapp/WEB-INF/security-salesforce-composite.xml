@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+	Licensed Materials - Property of IBM
+	IBM Product Name: 5725I02
+	© Copyright IBM Corp. 2005, 2015
+	U.S. Government Users Restricted Rights: Use, duplication or disclosure
+	restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:security="http://www.springframework.org/schema/security"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+						http://www.springframework.org/schema/security http://www.springframework.org/schema/security/spring-security-3.2.xsd">
+
+	<security:http entry-point-ref="sforceEntryPoint">
+
+		<security:custom-filter before="BASIC_AUTH_FILTER"
+			ref="sforceEntryPoint" />
+
+		<security:intercept-url pattern="/index.jsp"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/images/*"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/scripts/*"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/styles/*"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/theme/*"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/status.html"
+			access="ROLE_ANONYMOUS,ROLE_USER" requires-channel="https" />
+		<security:intercept-url pattern="/**" access="ROLE_USER"
+			requires-channel="https" />
+		<security:anonymous />
+	</security:http>
+
+	<security:authentication-manager alias="authenticationManager">
+		<security:authentication-provider ref="sforceAuthenticationProvider" />
+	</security:authentication-manager>
+
+
+	<bean id="sforceEntryPoint"
+		class="com.varicent.security.sforce.SforceEntryPoint"
+		depends-on="sforceProcessingFilterUrl">
+		<constructor-arg ref="sforceProcessingFilterUrl" />
+		<property name="authenticationManager" ref="authenticationManager" />
+	</bean>
+
+	<bean id="sforceProcessingFilterUrl" class="java.lang.String">
+		<constructor-arg value="/sforce_composite_login" />
+	</bean>
+
+	<bean id="sforceAuthenticationProvider"
+		class="com.varicent.security.sforce.SforceAuthenticationProvider">
+		<constructor-arg index="0" ref="compositeUserDetailsService" />
+	</bean>
+
+	<bean id="compositeUserDetailsService"
+		class="com.varicent.security.sforce.userdetails.CompositeUserDetailsService">
+		<constructor-arg index="0" ref="userService" />
+	</bean>
+</beans>

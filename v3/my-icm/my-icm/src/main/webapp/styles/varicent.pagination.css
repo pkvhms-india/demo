@@ -1,0 +1,54 @@
+/*varicent pagination css*/
+
+select.paginator {
+	margin-top: 20px;
+	float: center;
+	width: 70px !important;
+}
+
+span.paginator {
+	margin-top: 20px;
+	float: center;
+}
+
+.paginator li {
+	float: center;
+	display: inline-block;
+	list-style-type: none;
+	padding-top: 20px !important;
+}
+
+.paginator a {
+	color: #000000;
+	padding: 7px;
+	border: 1px solid #BBBBBB;
+	text-decoration: none !important;
+	text-align: center;
+	cursor: pointer;
+
+	-webkit-user-select: none;
+	/* Chrome/Safari */
+	-moz-user-select: none;
+	/* Firefox */
+	-ms-user-select: none;
+	/* IE10+ */
+}
+
+a.paginator.selected {
+	background: #B9D0E2;
+}
+
+div.paginatorloading {
+	background: url('../images/spinner.gif') no-repeat 0 0;
+	margin-right: 16px;
+	position: fixed;
+	top: 10%;
+	left: 50%;
+	display: none;
+	-webkit-user-select: none;
+	/* Chrome/Safari */
+	-moz-user-select: none;
+	/* Firefox */
+	-ms-user-select: none;
+	/* IE10+ */
+}

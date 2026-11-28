@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+	Licensed Materials - Property of IBM
+	IBM Product Name: 5725I02
+	© Copyright IBM Corp. 2005, 2015
+	U.S. Government Users Restricted Rights: Use, duplication or disclosure
+	restricted by GSA ADP Schedule Contract with IBM Corp.
+
+ -->
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:security="http://www.springframework.org/schema/security"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.0.xsd
+						http://www.springframework.org/schema/security http://www.springframework.org/schema/security/spring-security-3.2.xsd">
+
+	<bean id="springSecurityFilterChain"
+		class="org.springframework.security.web.FilterChainProxy">
+		<security:filter-chain-map request-matcher="ant">
+			<security:filter-chain pattern="/**"
+				filters="securityContextPersistenceFilter,authenticationProcessingFilter,anonymousProcessingFilter,exceptionTranslationFilter,filterInvocationInterceptor" />
+		</security:filter-chain-map>
+	</bean>
+
+	<bean id="securityContextPersistenceFilter"
+		class="org.springframework.security.web.context.SecurityContextPersistenceFilter" />
+
+	<bean id="authenticationProcessingFilter"
+		class="org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter">
+
+		<property name="authenticationManager" ref="authenticationManager" />
+		<property name="filterProcessesUrl" value="/j_spring_security_check" />
+
+		<property name="authenticationSuccessHandler">
+			<bean
+				class="org.springframework.security.web.authentication.SavedRequestAwareAuthenticationSuccessHandler">
+				<property name="defaultTargetUrl" value="/home.html" />
+			</bean>
+		</property>
+
+		<property name="sessionAuthenticationStrategy">
+			<bean
+				class="org.springframework.security.web.authentication.session.SessionFixationProtectionStrategy">
+				<property name="migrateSessionAttributes" value="true" />
+			</bean>
+		</property>
+
+		<property name="authenticationFailureHandler">
+			<bean
+				class="com.varicent.security.web.AuthenticationFailureEventListener">
+				<property name="defaultFailureUrl" value="login.html" />
+			</bean>
+		</property>
+	</bean>
+
+	<bean id="authenticationManager"
+		class="org.springframework.security.authentication.ProviderManager">
+		<property name="providers">
+			<list>
+				<ref bean="ldapAuthenticationProvider" />
+				<ref bean="anonymousAuthenticationProvider" />
+			</list>
+		</property>
+	</bean>
+
+	<bean id="anonymousProcessingFilter"
+		class="org.springframework.security.web.authentication.AnonymousAuthenticationFilter">
+		<property name="key" value="varicent" />
+		<property name="userAttribute" value="anonymous,ROLE_ANONYMOUS" />
+	</bean>
+
+	<bean id="anonymousAuthenticationProvider"
+		class="org.springframework.security.authentication.AnonymousAuthenticationProvider">
+		<property name="key" value="varicent" />
+	</bean>
+
+	<bean id="exceptionTranslationFilter"
+		class="org.springframework.security.web.access.ExceptionTranslationFilter">
+		<property name="authenticationEntryPoint" ref="authenticationEntryPoint" />
+	</bean>
+
+	<bean id="authenticationEntryPoint"
+		class="org.springframework.security.web.authentication.LoginUrlAuthenticationEntryPoint">
+		<property name="loginFormUrl" value="/login.html" />
+	</bean>
+
+	<bean id="roleAnonymous"
+		class="org.springframework.security.access.SecurityConfig">
+		<constructor-arg value="ROLE_ANONYMOUS" />
+	</bean>
+
+	<bean id="roleUser"
+		class="org.springframework.security.access.SecurityConfig">
+		<constructor-arg value="ROLE_USER" />
+	</bean>
+
+	<bean id="security_fully_opened" class="java.util.ArrayList">
+		<constructor-arg>
+			<list>
+				<ref bean="roleAnonymous" />
+				<ref bean="roleUser" />
+			</list>
+		</constructor-arg>
+	</bean>
+
+	<bean id="security_user_restricted" class="java.util.ArrayList">
+		<constructor-arg>
+			<list>
+				<ref bean="roleUser" />
+			</list>
+		</constructor-arg>
+	</bean>
+
+	<bean id="filterInvocationInterceptor"
+		class="org.springframework.security.web.access.intercept.FilterSecurityInterceptor">
+		<property name="authenticationManager" ref="authenticationManager" />
+		<property name="accessDecisionManager" ref="accessDecisionManager" />
+		<property name="securityMetadataSource">
+			<bean
+				class="org.springframework.security.web.access.intercept.DefaultFilterInvocationSecurityMetadataSource">
+				<constructor-arg>
+					<map>
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/index.jsp" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/login.*" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/images/*" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/scripts/*" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/styles/*" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/theme/*" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/status.html" />
+								</bean>
+							</key>
+
+							<ref bean="security_fully_opened" />
+						</entry>
+
+						<entry>
+							<key>
+								<bean
+									class="org.springframework.security.web.util.matcher.AntPathRequestMatcher">
+									<constructor-arg value="/**" />
+								</bean>
+							</key>
+
+							<ref bean="security_user_restricted" />
+						</entry>
+					</map>
+				</constructor-arg>
+			</bean>
+		</property>
+	</bean>
+
+	<bean id="accessDecisionManager"
+		class="org.springframework.security.access.vote.AffirmativeBased">
+		<property name="allowIfAllAbstainDecisions" value="false" />
+		<property name="decisionVoters">
+			<list>
+				<bean class="org.springframework.security.access.vote.RoleVoter" />
+			</list>
+		</property>
+	</bean>
+
+	<bean id="contextSource"
+		class="org.springframework.security.ldap.DefaultSpringSecurityContextSource">
+		<constructor-arg value="${ldap.providerUrl}" />
+		<property name="userDn" value="${ldap.managerDn}" />
+		<property name="password" value="${ldap.managerPassword}" />
+	</bean>
+
+	<bean id="userSearch"
+		class="com.varicent.security.ldap.FilterBasedLdapUserSearch">
+		<constructor-arg value="${ldap.userSearchBase}" />
+		<constructor-arg value="${ldap.userSearchFilter}" />
+		<constructor-arg ref="contextSource" />
+		<property name="searchSubtree" value="true" />
+	</bean>
+
+	<bean id="userMapper" class="com.varicent.security.ldap.UserMapper">
+		<constructor-arg value="${ldap.userKeyAttribute}" />
+		<constructor-arg ref="payeeDao" />
+		<constructor-arg ref="userDao" />
+	</bean>
+
+	<bean id="ldapAuthenticationProvider"
+		class="org.springframework.security.ldap.authentication.LdapAuthenticationProvider">
+		<constructor-arg>
+			<bean
+				class="org.springframework.security.ldap.authentication.BindAuthenticator">
+				<constructor-arg ref="contextSource" />
+				<property name="userSearch" ref="userSearch" />
+			</bean>
+		</constructor-arg>
+		<property name="userDetailsContextMapper" ref="userMapper" />
+	</bean>
+
+	<bean id="userField" class="com.varicent.security.domain.UserKey">
+		<constructor-arg value="${ldap.userKeyColumn}" />
+	</bean>
+
+	<bean id="logoutConfig" class="com.varicent.security.web.LogoutConfig">
+		<property name="view" value="redirect:/" />
+	</bean>
+
+	<bean id="authMethod" class="com.varicent.security.domain.AuthMethod">
+		<constructor-arg value="LDAP" />
+	</bean>
+
+</beans>
