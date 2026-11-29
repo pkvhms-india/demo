@@ -1,0 +1,2560 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+        <meta content='width=device-width; initial-scale=1.0;' name='viewport'/>
+        <link rel="stylesheet" href="/zvaricentuat2indint/styles/varicent.css" type="text/css"/>
+        <link rel="icon" href="/zvaricentuat2indint/images/favicon.ico" type="image/x-icon"/>
+        <script src="/zvaricentuat2indint/scripts/prototype.js" type="text/javascript"></script>
+        <script src="/zvaricentuat2indint/scripts/csp-bindings.js" type="text/javascript"></script>
+        <script src="/zvaricentuat2indint/scripts/form.js" type="text/javascript"></script>
+        <script src="/zvaricentuat2indint/scripts/webforms.js" type="text/javascript"></script>
+        <style type="text/css">
+            td.webform_cell_style_607 {
+                background-color: rgb(255,255,255);
+                color: rgb(0,0,0);
+                font-family: Tahoma;
+                font-size: 9.75pt;
+                font-style: normal;
+                font-weight: normal;
+                text-align: center;
+                text-decoration: none;
+            }
+
+            td.webform_cell_style_688 {
+                background-color: rgb(255,255,255);
+                color: rgb(0,0,0);
+                font-family: Tahoma;
+                font-size: 9.75pt;
+                font-style: normal;
+                font-weight: normal;
+                text-align: left;
+                text-decoration: none;
+            }
+
+            td.webform_cell_style_1032 {
+                background-color: rgb(255,255,255);
+                color: rgb(0,0,0);
+                font-family: Calibri;
+                font-size: 10.0pt;
+                font-style: normal;
+                font-weight: normal;
+                text-align: left;
+                text-decoration: none;
+            }
+
+            td.webform_cell_style_605 {
+                background-color: rgb(255,255,255);
+                color: rgb(0,0,0);
+                font-family: Calibri;
+                font-size: 9.75pt;
+                font-style: normal;
+                font-weight: normal;
+                text-align: left;
+                text-decoration: none;
+            }
+        </style>
+        <title>Web Forms</title>
+        <style type="text/css">
+            .infobox h2 {
+                background-color: #96AAC2;
+            }
+
+            #customize_data .header_row {
+                background-color: #96AAC2;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="globalDiv">
+            <script src="/zvaricentuat2indint/scripts/jquery.min.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/jquery-migrate.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/dropdown.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/common.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/concertIntegration.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/easyXDM/easyXDM.min.js" type="text/javascript"></script>
+            <script src="/zvaricentuat2indint/scripts/about.js" type="text/javascript"></script>
+            <div class="modalPopup"></div>
+            <div class="modalPopupWrapper">
+                <div class="modalPopupPosition"></div>
+                <div class="modalPopupContent">
+                    <img src='/zvaricentuat2indint/images/about.png'/>
+                    <p id="version"></p>
+                    <p id="description">
+                        Licensed Materials - Property of IBM Corp. © Copyright IBM Corporation and other(s) 2005, 2017. IBM, the IBM logo and ibm.com are trademarks or registered trademarks of International Business Machines Corp., registered in many jurisdictions worldwide. A current list of IBM trademarks is available on the Web at www.ibm.com/legal/copytrade.shtml. Other product and service names might be trademarks of IBM or other companies. Your use of this offering is subject to the IBM Cloud Services Agreement and the associated Service Description or the SaaS General Terms of Use and the IBM Incentive Compensation Management on Cloud Term of Use, depending on the agreements your organization has with IBM. Your use of this offering must comply with these terms. If you have any questions about which terms apply, you should ask your system administrator. US Government Users Restricted Rights - Use, duplication or disclosure restricted by GSA ADP Schedule Contract with IBM Corp.<br/>
+                        <br/>
+                        <a target="_blank" rel="noopener noreferrer" href="/zvaricentuat2indint/docs/IbmIcmNotices.txt">IBM Incentive Compensation Management Notices</a>
+                    </p>
+                    <div id="footer">
+                        <span id="left">
+                            <button class="okBtn">OK</button>
+                        </span>
+                        <span id="right">
+                            <img id="java-logo" src='/zvaricentuat2indint/images/java-logo.png'/>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div id="masthead">
+                <div id="nav">
+                    <div class="masthead_subdiv">
+                        <div id="brand">
+                            <img src="/zvaricentuat2indint/theme/logo.do" width="124.0" height="46.0"/>
+                        </div>
+                    </div>
+                    <div class="masthead_subdiv">
+                        <ul id="main_nav">
+                            <li class="mainTab selected">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=5">Profile Management</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=57">Agency Reports</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=93">Tax Reports</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=120">ACS Reports</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=144">ACS History</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=164">New Bancassurance Reports</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=1218">WebForm</a>
+                            </li>
+                            <li class="mainTab ">
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=1221">Testing</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="utilities">
+                        <div class="message_center_icon " data-csp-nav="/zvaricentuat2indint/messages/index.html" title="Message Center"></div>
+                        <div id="user_icon"></div>
+                        <div id="current_user" title="Alvin&#46;Brainner&#64;zurich&#46;co&#46;id">Alvin &#46;Brainner &#64;zurich &#46;co &#46;id</div>
+                        <div id="downarrow">
+                            <a href="" class="logout">
+                                <div id="downarrow_icon"></div>
+                            </a>
+                            <ul id="dropdown">
+                                <li>
+                                    <a href="mailto:">
+                                        <img src="/zvaricentuat2indint/images/help.png"/>
+                                        <span>Request Assistance</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="about">
+                                        <var id="version" data=""></var>
+                                        <img src="/zvaricentuat2indint/images/about-icon.png"/>
+                                        <span>About</span>
+                                    </a>
+                                </li>
+                                <li class="divider"></li>
+                                <li>
+                                    <a href="/zvaricentuat2indint/logout.html">
+                                        <img src="/zvaricentuat2indint/images/logout.png"/>
+                                        <span>Logout</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="subhead">
+                <div id="nav">
+                    <div id="n_subNavContainer">
+                        <ul id="n_subNav">
+                            <li class="selected">
+                                <a href="/zvaricentuat2indint/reporting/index.html?tabId=5">Agent Profile Management</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=87">Bank Account Type Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=88">Bank Key Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=89">New Agency Name Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=90">Principal Name Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=91">Sales Office Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=134">Region Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=135">GAD Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=136">AGAD Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=137">CAO Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=138">ProvinceCity Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=139">Agency Hierarchy Registration</a>
+                            </li>
+                            <li>
+                                <a href="/zvaricentuat2indint/webforms/index.html?tabId=1222">Test1</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div id="content">
+                <div id="webforms">
+                    <div id="filters">
+                        <form method="post">
+                            <input type="hidden" name="id" value="31"/>
+                            <input type="hidden" name="token" value="jMk0DS9dQxOzz0B7QHasFg=="/>
+                            <input type="hidden" name="resultRevision" value="1149796363"/>
+                            <input type="hidden" name="systemDate" value="29/11/2026"/>
+                            <input type="hidden" name="pageLocale" value="en_US"/>
+                            <!-- send back the list of filters so we know which filter value goes to which filter -->
+                            <!-- Tabbing removed from loop to prevent extra whitespace in html -->
+                            <input type="hidden" name="filterIds" value="2"/>
+                            <!-- Tabbing removed from loop to prevent extra whitespace in html -->
+                            <div class="filter">
+                                <div class="filter_field">
+                                    <span class="spanFilterValues">
+                                        <select name="filterValues">
+                                            <option value="">Select Agent</option>
+                                            <option value="60011986">
+
+
+(60011986) KCP Kampung Baru
+
+
+
+</option>
+                                            <option value="60001001">
+
+
+(60001001) Meilya Gunawan
+
+
+
+</option>
+                                            <option value="61000870">
+
+
+(61000870) Oyon
+
+
+
+</option>
+                                            <option value="61000872">
+
+
+(61000872) Sugi Hastuti
+
+
+
+</option>
+                                            <option value="60009568">
+
+
+(60009568) Wendha Halomoan Sinaga
+
+
+
+</option>
+                                        </select>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="actions">
+                                <div class="action_item">
+                                    <input type="submit" class="action_button" value="Apply"/>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <script nonce="q4XY69XPm0AE2l4BzFiqAA==" type="text/javascript">
+                        function filterRecruitedBy() {
+                            var RecruitedByList = {};
+                            var payeeIDPass = JSHelper.getValueFormTableCell3('tblPayeeId', 1, 0);
+                            var newSelect = document.createElement("select");
+                            newSelect.appendChild(JSHelper.createSelectOption("", "---Please Select---"));
+
+                            var serverURL = AJAXHelper.getServerURL();
+
+                            var search = document.getElementById("recruitedById");
+                            var url = null;
+                            var WEB_SERVICE_URL_AGENT_NAME = JSHelper.getValueFormTableCell3("tblCfgWebService", 5, 0);
+                            var WEB_SERVICE_URL_AGENT_ID = JSHelper.getValueFormTableCell3("tblCfgWebService", 4, 0);
+
+                            if (search.value == null || search.value == "") {
+                                url = serverURL + AJAXHelper.PROXY_JSP + "?" + AJAXHelper.WEB_SERVICE_URL_REC_BY + "/" + payeeIDPass;
+
+                            } else {
+                                if (isNaN(search.value)) {
+                                    var str = search.value;
+                                    str = str.replace(/ /g, "_");
+                                    url = serverURL + AJAXHelper.PROXY_JSP + "?" + WEB_SERVICE_URL_AGENT_NAME + "/" + payeeIDPass + "/" + str;
+                                } else {
+                                    url = serverURL + AJAXHelper.PROXY_JSP + "?" + WEB_SERVICE_URL_AGENT_ID + "/" + payeeIDPass + "/" + search.value;
+                                }
+                            }
+
+                            var xmlHttp = AJAXHelper.getRequestObject();
+                            xmlHttp.open("GET", url, false);
+                            xmlHttp.send();
+                            console.log(xmlHttp.responseXML);
+                            var recPayeeID = xmlHttp.responseXML.getElementsByTagName('PayeeID_');
+                            var recPayeeName = xmlHttp.responseXML.getElementsByTagName('FirstName');
+                            var recPayeeIDLength = recPayeeID.length;
+                            var payeeName = ""
+                              , payeeId = "";
+
+                            for (var i = 0; i <= recPayeeIDLength - 1; i++) {
+                                payeeId = recPayeeID[i].firstChild.nodeValue;
+                                if (recPayeeName[i].firstChild != null)
+                                    payeeName = recPayeeName[i].firstChild.nodeValue;
+                                if (payeeId != '&nbsp;' && payeeName != '&nbsp;') {
+                                    RecruitedByList[payeeId] = payeeName;
+                                    var newOption = JSHelper.createSelectOption(payeeId, payeeName);
+                                    //newOption.text = payeeName+ "(" + payeeId + ")";
+                                    newOption.text = payeeId + "(" + payeeName + ")";
+                                    newSelect.appendChild(newOption);
+                                }
+                            }
+
+                            var selOptions = newSelect.getElementsByTagName("option");
+                            var selRptOptionsLength = selOptions.length;
+                            //alert(" selRptOptionsLength :: "+selRptOptionsLength);
+
+                            var IDX_ReportingTo = 6;
+                            //var elTables = ["tblCfgPayeeRecruitmentEdit","tblCfgPayeeRecruitmentNew"];
+                            var elTables = ["tblCfgPayeeRecruitmentNew"];
+                            for (var i = 0; i < elTables.length; i++) {
+                                var elTblRows = JSHelper.getTableRows(elTables[i]);
+                                for (var j = 1; j < elTblRows.length - 1; j++) {
+                                    var elSelect = elTblRows[j].cells[IDX_ReportingTo].getElementsByTagName("select")[0];
+                                    if (elSelect) {
+                                        var thisSelect = newSelect.cloneNode(true);
+                                        //if(!RecruitedByList[elSelect.value] && elSelect.value){
+                                        //	alert(" table Name :: "+elTables[i]);
+                                        //	alert(" elSelect.value ::"+elSelect.value);
+                                        //	var newOption = JSHelper.createSelectOption(elSelect.value,elSelect.options[elSelect.selectedIndex].innerHTML);
+                                        //	//newOption.text = elSelect.options[elSelect.selectedIndex].innerHTML + " (" + elSelect.value + ")";
+                                        //	newOption.text = elSelect.value + " (" + elSelect.options[elSelect.selectedIndex].innerHTML+ ")";
+                                        //	thisSelect.appendChild(newOption);
+                                        //}
+                                        thisSelect.name = elSelect.name;
+                                        thisSelect.onchange = elSelect.onchange;
+                                        thisSelect.value = elSelect.value;
+                                        elSelect.parentNode.replaceChild(thisSelect, elSelect);
+
+                                        //thisSelect.getElementsByTagName("option");					
+                                        //var selRptOptionsLength=selOptions.length;
+                                        //	alert(" selRptOptionsLength :: "+selRptOptionsLength);
+
+                                    }
+                                }
+                            }
+
+                        }
+
+                        /**************************
+ * Form-specific Functions
+ **************************/
+                        var payeeID, payeeName;
+                        var testDate, dateFormat, currentDate;
+
+                        document.observe('dom:loaded', function() {
+                            payeeID = JSHelper.getValueFormTableCell3('tblPayeeId', 1, 0);
+                            payeeName = JSHelper.getValueFormTableCell3('tblPayeeId', 2, 0);
+
+                            //  Added For  Recruited By Dropdown
+
+                            AJAXHelper.WEB_APP_NAME = "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 1, 0);
+                            AJAXHelper.WEB_SERVICE = JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            AJAXHelper.PROXY_JSP = AJAXHelper.WEB_APP_NAME + "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            AJAXHelper.WEB_SERVICE_URL_REC_BY = JSHelper.getValueFormTableCell3("tblCfgWebService", 3, 0);
+
+                            // End of Recruited By Dropdown
+
+                            testDate = JSHelper.getValueFormTableCell3('tblPayeeId', 3, 0);
+                            dateFormat = DateHelper.determineDateFormat(testDate);
+                            JSHelper.MESSAGES["FORM_ERR_MSG_DATE_FORMAT"] = JSHelper.MESSAGES["FORM_ERR_MSG_DATE_FORMAT"].replace('###', dateFormat.STR_DATE_FORMAT);
+
+                            JSHelper.markNumericFields();
+
+                            validations();
+                            layoutAdjustments();
+
+                            JSHelper.hideTableColumns();
+                            JSHelper.hideElement(document.getElementById("filters"));
+                            JSHelper.localizeErrorMessages();
+                            JSHelper.addNavigationLinks();
+                            JSHelper.addCurrentUserText(JSHelper.MESSAGES["FORM_MSG_CURR_AGENT"].replace('###', payeeName).replace('***', payeeID));
+                            JSHelper.addCurrentUserText(JSHelper.MESSAGES["FORM_MSG_CURR_DATE_FORMAT"].replace('###', dateFormat.STR_DATE_FORMAT));
+                            JSHelper.hideEmptyEditRows();
+
+                            var Today = DateHelper.getCurrentDateObj(currentDate);
+                            JSHelper.setValueFormTableEditableCellDate('tblCfgPayeeRecruitmentNew', 3, 1, Today);
+                            JSHelper.setValueFormTableEditableCellDate('tblCfgPayeeRecruitmentNew', 4, 1, "12/31/2099");
+                            JSHelper.setValueFormTableEditableCellDate('tblCfgPayeeRecruitmentNew', 5, 1, Today);
+
+                            //--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                            //var EnterRecruitedBy = document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[6].children[0].children[0].getAttribute("name");
+                            //var EditRecruitedBy = document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[6].children[0].children[0].getAttribute("name");
+                            //var EnterDevelopmentmanager = document.getElementById('tblCfgPayeeRecruitmentNew').rows[5].cells[15].children[0].children[0].getAttribute("name");
+                            //var EditDevelopmentmanager = document.getElementById('tblCfgPayeeRecruitmentEdit').rows[5].cells[15].children[0].children[0].getAttribute("name");
+                            //var EnterReferredBy= document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[7].children[0].children[0].getAttribute("name");
+                            //var EditReferredBy= document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[7].children[0].children[0].getAttribute("name");
+
+                            var selects = document.getElementsByTagName('select');
+                            for (var z = 0; z < selects.length; z++) {
+                                var SelectName = selects[z].name;
+                                var optionlength = selects[z].options.length;
+                                // &&  selects[z].parentElement.parentElement.nodeName  ==  "TD"
+                                // if((optionlength <1000 && selects[z].parentElement.nodeName  ==  "SPAN" )|| SelectName == EnterRecruitedBy || SelectName == EditRecruitedBy || SelectName == EnterDevelopmentmanager || //SelectName == EditDevelopmentmanager || SelectName == EnterReferredBy || SelectName == EditReferredBy ) {
+                                if (selects[z].parentElement.nodeName == "SPAN" && selects[z].parentElement.parentElement.nodeName == "TD") {
+                                    //selects[z].parentElement.parentElement.innerHTML = "<select>"+selects[z].innerHTML+"</select>";
+                                    selects[z].parentElement.parentElement.innerHTML = selects[z].parentElement.innerHTML;
+                                }
+
+                            }
+                            //var EnterRecruitedBy1 = document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[6].children[0].getAttribute("name");
+                            //var EditRecruitedBy1 = document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[6].children[0].getAttribute("name");
+                            //var EnterDevelopmentmanager1 = document.getElementById('tblCfgPayeeRecruitmentNew').rows[5].cells[15].children[0].getAttribute("name");
+                            //var EditDevelopmentmanager1 = document.getElementById('tblCfgPayeeRecruitmentEdit').rows[5].cells[15].children[0].getAttribute("name");
+                            //var EnterReferredBy1= document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[7].children[0].getAttribute("name");
+                            //var EditReferredBy1= document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[7].children[0].getAttribute("name");
+
+                            // To Remove id values in select tag --Vamshi
+                            var x = document.getElementsByTagName("select");
+                            for (var i = 0; i < x.length; i++) {
+                                var opt = x[i].options;
+                                //var c=document.getElementsByName('cell_13884_0_3_');
+                                //alert(c[0].options.length);
+                                var selectagname = x[i].name;
+                                if (opt.length < 1000) {
+                                    for (var j = 0; j < opt.length; j++) {
+                                        var res = opt[j].innerHTML.replace(/\(([^)]+)\)/, '');
+                                        opt[j].innerHTML = res;
+                                    }
+                                }
+                            }
+                            //------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  
+
+                            //layoutAdjustments();
+
+                            //-------------------------------------------------------Reqruitedbyissue if -->Vamshi------------------------------
+
+                            document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[6].children[0].onchange = function() {
+                                var cellvalue = document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[6].children[0].name;
+                                var value = cellvalue.substring(5);
+                                var editvalue = "edit_" + value;
+                                document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[6].children[0].name = editvalue;
+
+                            }
+                            ;
+
+                            var IDX_ReportingTo = 6;
+                            var elTables = ["tblCfgPayeeRecruitmentEdit"];
+                            for (var i = 0; i < elTables.length; i++) {
+                                var elTblRows = JSHelper.getTableRows(elTables[i]);
+                                for (var j = 1; j < elTblRows.length - 1; j++) {
+                                    var elSelect = elTblRows[j].cells[IDX_ReportingTo].getElementsByTagName("select")[0];
+                                    if (elSelect) {
+                                        var value = elSelect.name.substring(5);
+                                        var editvalue = "edit_" + value;
+                                        elSelect.name = editvalue;
+
+                                    }
+                                }
+
+                            }
+                            //------------------------------------------------------------------------------------------------------- for PayeeID Updation edit--------
+                            //document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[1].children[0].name="edit_16064_0_0_";
+
+                            //document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[1].appendChild(document.createTextNode(122));
+                            //var payeeidname ='('+payeeID+')' + '&nbsp' + payeeName;
+                            //document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[1].innerHTML=payeeidname;
+
+                            //textContent
+
+                            //-----------------------------------------------------------------------------------------------------------------------------------------
+                            jQuery(function($) {
+                                $(document).ready(function() {
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(1) select").append("<option value=" + payeeID + "></option>");
+                                    var lTitle = $("#tblRead tr:eq(0) td:eq(2)").text().replace(/\s+/g, " ");
+                                    console.log(lTitle);
+                                    // || lTitle == "CC"
+                                    if ((lTitle == "IT" || lTitle == "COMP") && lTitle != undefined) {
+                                        // $("#content").css("pointer-events","none");
+                                        $("#divNavigate").css("pointer-events", "auto");
+                                    }
+
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(1) select").append("<option value=" + payeeID + "></option>");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(6) select").addClass("none searchRecruitid searchCls").attr("id", "searchRecruitid");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(7) select").addClass("none searchReffdid searchCls").attr("id", "searchReffdid");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(5) td:eq(15) select").addClass("none searchDevManagid searchCls").attr("id", "searchDevManagid");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(6)").prepend("<input type='text' id='RecruitedBykey' class='searchpayee' />");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(7)").prepend("<input type='text' id='ReffedBykey' class='searchpayee' />");
+                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq(5) td:eq(15)").prepend("<input type='text' id='DevManagkey' class='searchpayee' />");
+
+                                    $(document).on("change", "#searchRecruitid, #searchReffdid, #searchDevManagid", function() {
+                                        var optionSelected = $("option:selected", this);
+                                        var valueSelected = $("option:selected", this).text();
+                                        $(this).prev().val(valueSelected)
+                                        $(this).addClass("none");
+                                    })
+
+                                    $(document).on("focus", ".searchpayee", function() {
+                                        $(this).val('');
+                                        $(this).next().addClass("none");
+                                    })
+
+                                    $(document).mouseup(function(e) {
+                                        var searchone = $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(6) select");
+                                        var searchtwo = $("#tblCfgPayeeRecruitmentNew tbody tr:eq(1) td:eq(7) select");
+                                        var searchthree = $("#tblCfgPayeeRecruitmentNew tbody tr:eq(5) td:eq(15) select");
+
+                                        if (!searchone.is(e.target) && searchone.has(e.target).length === 0) {
+                                            searchone.hide();
+                                        }
+                                        if (!searchtwo.is(e.target) && searchtwo.has(e.target).length === 0) {
+                                            searchtwo.hide();
+                                        }
+                                        if (!searchthree.is(e.target) && searchthree.has(e.target).length === 0) {
+                                            searchthree.hide();
+                                        }
+
+                                    });
+
+                                    var globalTimeout = null;
+                                    $(document).on("keyup", ".searchpayee", function(event) {
+                                        var search = $(this).val();
+                                        var getID = $(this).attr("id");
+                                        var getTdInd = $(this).parent().index();
+                                        var getTrInd = $(this).parents("tr").index();
+                                        var getSelId = $(this).next().attr("id");
+
+                                        if (globalTimeout != null) {
+                                            clearTimeout(globalTimeout);
+                                        }
+                                        globalTimeout = setTimeout(function() {
+                                            globalTimeout = null;
+                                            if ((event.keyCode == 8 || event.keyCode == 46) && (search == null || search == "" || search == undefined)) {
+                                                if ($("#tblCfgPayeeRecruitmentNew tbody tr:eq('" + getTrInd + "') td:eq('" + getTdInd + "') select").hasClass("none") == false) {
+                                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq('" + getTrInd + "') td:eq('" + getTdInd + "') select").addClass("none");
+                                                }
+                                                return;
+                                            }
+                                            var RecruitedByList = {};
+                                            var payeeIDPass = JSHelper.getValueFormTableCell3('tblPayeeId', 1, 0);
+                                            var newSelect = document.createElement("select");
+                                            newSelect.multiple = "multiple";
+                                            newSelect.id = getSelId;
+                                            //newSelect.appendChild(JSHelper.createSelectOption("","---Please Select---"));
+
+                                            var cellvalue = document.getElementById('tblCfgPayeeRecruitmentNew').rows[getTrInd].cells[getTdInd].children[0].name;
+                                            var value = cellvalue.substring(5);
+                                            var editvalue = "edit_" + value;
+                                            newSelect.name = editvalue;
+
+                                            var serverURL = AJAXHelper.getServerURL();
+                                            var url = null;
+                                            var WEB_SERVICE_URL_AGENT_NAME = JSHelper.getValueFormTableCell3("tblCfgWebService", 5, 0);
+                                            var WEB_SERVICE_URL_AGENT_ID = JSHelper.getValueFormTableCell3("tblCfgWebService", 4, 0);
+
+                                            if (search == null || search == "" || search == undefined) {
+                                                url = serverURL + AJAXHelper.PROXY_JSP + "?" + AJAXHelper.WEB_SERVICE_URL_REC_BY + "/" + payeeIDPass;
+
+                                            } else {
+                                                if (isNaN(search)) {
+                                                    var str = search;
+                                                    str = str.replace(/ /g, "_");
+                                                    url = serverURL + AJAXHelper.PROXY_JSP + "?" + WEB_SERVICE_URL_AGENT_NAME + "/" + payeeIDPass + "/" + str;
+                                                } else {
+                                                    url = serverURL + AJAXHelper.PROXY_JSP + "?" + WEB_SERVICE_URL_AGENT_ID + "/" + payeeIDPass + "/" + search;
+                                                }
+                                            }
+
+                                            var xmlHttp = AJAXHelper.getRequestObject();
+                                            xmlHttp.open("GET", url, false);
+                                            xmlHttp.send();
+                                            console.log(xmlHttp.responseXML);
+                                            var recPayeeID = xmlHttp.responseXML.getElementsByTagName('PayeeID_');
+                                            var recPayeeName = xmlHttp.responseXML.getElementsByTagName('FirstName');
+                                            var recPayeeIDLength = recPayeeID.length;
+                                            var payeeName = ""
+                                              , payeeId = "";
+
+                                            for (var i = 0; i <= recPayeeIDLength - 1; i++) {
+                                                payeeId = recPayeeID[i].firstChild.nodeValue;
+                                                if (recPayeeName[i].firstChild != null)
+                                                    payeeName = recPayeeName[i].firstChild.nodeValue;
+                                                if (payeeId != '&nbsp;' && payeeName != '&nbsp;') {
+                                                    RecruitedByList[payeeId] = payeeName;
+                                                    var newOption = JSHelper.createSelectOption(payeeId, payeeName);
+                                                    newOption.text = payeeName + " (" + payeeId + ")";
+                                                    //newOption.text = payeeId + " (" + payeeName+ ")";
+                                                    newSelect.appendChild(newOption);
+                                                }
+                                            }
+
+                                            /* var selOptions=newSelect.getElementsByTagName("option");					
+		 var selRptOptionsLength=selOptions.length;	
+	
+                 var IDX_ReportingTo = 6;
+		 //var elTables = ["tblCfgPayeeRecruitmentEdit","tblCfgPayeeRecruitmentNew"];
+		 var elTables = ["tblCfgPayeeRecruitmentNew"];
+ 	         for(var i=0; i<elTables.length; i++) {
+			var elTblRows = JSHelper.getTableRows(elTables[i]);
+		        for(var j=1; j<elTblRows.length-1; j++) {
+				var elSelect = elTblRows[j].cells[IDX_ReportingTo].getElementsByTagName("select")[0];
+				if(elSelect) {
+					var thisSelect = newSelect.cloneNode(true);
+					thisSelect.name = elSelect.name;
+					thisSelect.onchange = elSelect.onchange;
+					thisSelect.value = elSelect.value;
+					elSelect.parentNode.replaceChild(thisSelect, elSelect);	
+					
+				}
+			}
+		 }*/
+
+                                            var elSelect = document.getElementById("tblCfgPayeeRecruitmentNew").rows[getTrInd].cells[getTdInd].getElementsByTagName("select")[0];
+                                            if (elSelect) {
+                                                var thisSelect = newSelect.cloneNode(true);
+                                                thisSelect.name = elSelect.name;
+                                                thisSelect.onchange = elSelect.onchange;
+                                                thisSelect.value = elSelect.value;
+                                                elSelect.parentNode.replaceChild(thisSelect, elSelect);
+                                            }
+
+                                            if (recPayeeIDLength == 0) {
+                                                if ($("#tblCfgPayeeRecruitmentNew tbody tr:eq('" + getTrInd + "') td:eq('" + getTdInd + "') select").hasClass("none") == false) {
+                                                    $("#tblCfgPayeeRecruitmentNew tbody tr:eq('" + getTrInd + "') td:eq('" + getTdInd + "') select").addClass("none");
+                                                }
+                                                return;
+                                            }
+                                            $("#" + getSelId).css("overflow-y", "scroll");
+                                        }, 300);
+                                        // globaltimeout end
+
+                                    });
+                                    // keyup end
+
+                                });
+                            });
+
+                            //-----------------------------------------------------------------------------------------------------------------------------------------
+
+                        });
+
+                        function hideDefaultButtons() {
+                            JSHelper.hideElement(document.getElementById("button_export"));
+                            JSHelper.hideElement(document.getElementById("button_submit"));
+                        }
+
+                        function lValid(argSt, argEnd, argTab, argGvEnd) {
+                            var lb = true;
+                            lEndD = argEnd;
+                            var endD = new Date(lEndD);
+                            endD.setDate(endD.getDate() + 1);
+                            var endDdd = endD.getDate();
+                            var endDmm = endD.getMonth() + 1;
+                            var endDyy = endD.getFullYear();
+                            var stD = argSt;
+                            var startD = new Date(stD);
+                            var startDdd = startD.getDate();
+                            var startDmm = startD.getMonth() + 1;
+                            var startDyy = startD.getFullYear();
+                            if (endDdd == startDdd && endDmm == startDmm && endDyy == startDyy) {
+                                var gEndDate = new Date(argGvEnd);
+                                if (gEndDate >= startD) {
+                                    lb = true;
+                                    return true;
+                                } else {
+                                    alert("End date should be greater than the start date " + argTab);
+                                    lb = false;
+                                    return false;
+                                }
+                            } else {
+                                alert("Start date is not sequence with existing end date " + argTab);
+                                lb = false;
+                                return false;
+                            }
+                        }
+
+                        // TODO: Localize table name in alert()
+                        function formSubmit() {
+                            //alert( document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[2].innerHTML);
+                            // document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[2].innerHTML=payeeID;
+                            //console.log( document.getElementById('tblCfgPayeeRecruitmentEdit').rows[1].cells[2].innerHTML);
+                            //document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[1].children[0].onchange();
+                            // document.getElementById('tblCfgPayeeRecruitmentNew').rows[1].cells[4].children[0].onchange();
+                            var elTables = JSHelper.TABLE_NAMES;
+                            for (var i = 0; i < elTables.length; i++) {
+
+                                var elRows = JSHelper.getTableRows(elTables[i]);
+                                var isNewTable = elTables[i].indexOf("New") > 0;
+                                var checkEditTable = !isNewTable && JSHelper.TABLES[elTables[i]].ORIG_NUM_ROWS[0] > 1;
+
+                                // For multi-row tables with numeric fields on multiple rows
+                                var newTablePopulated = false;
+
+                                var colIdx = JSHelper.TABLES[elTables[i]].KEY_COLS;
+                                var dateCols = JSHelper.TABLES[elTables[i]].DATE_COLS;
+                                for (var j = 1; j < elRows.length - 1; j++) {
+
+                                    var fieldsFilled = 0;
+
+                                    // Only check required fields for a New Table and for the 1st row. This form only allows
+                                    // one new record at a time. An Edit table record already exists, so we know the required
+                                    // fields exist.
+                                    if (isNewTable && j == 1) {
+                                        for (var k = 0; k < colIdx.length; k++) {
+                                            if (elRows[j].cells[colIdx[k]].firstChild && !JSHelper.isBlank(elRows[j].cells[colIdx[k]].firstChild.value)) {
+                                                fieldsFilled++;
+                                            }
+                                        }
+
+                                        if (elTables[i] == "tblCfgPayeeRecruitmentNew" && fieldsFilled == 1) {
+                                            fieldsFilled = 0;
+
+                                        }
+                                    }
+
+                                    if (fieldsFilled > 0 && fieldsFilled != colIdx.length) {
+                                        alert(JSHelper.MESSAGES["FORM_ERR_MSG_MISSING_KEY_FIELDS"].replace('###', elTables[i]));
+                                        return false;
+
+                                    } else if (fieldsFilled == colIdx.length || (checkEditTable && j < JSHelper.TABLES[elTables[i]].ORIG_NUM_ROWS[0])) {
+                                        // Check Start/End Dates if New Table and 1st row...OR...Edit Table and a row that is a "primary key" row.
+                                        // Remember that there could be multiple rows in the Edit table, but only one is shown at a time, via the <SELECT>
+                                        if ((isNewTable && j == 1) || (checkEditTable && j < JSHelper.TABLES[elTables[i]].ORIG_NUM_ROWS[0])) {
+                                            if (!DateHelper.checkStartEndDate(elTables[i], j, JSHelper.TABLES[elTables[i]].START_END_DATE_COLS)) {
+                                                return false;
+                                            }
+
+                                            JSHelper.setValueFormTableEditableCell3(elRows[j], 1, payeeID);
+
+                                            newTablePopulated = isNewTable;
+
+                                            for (var k = 0; k < dateCols.length; k++) {
+                                                var elFirst = JSHelper.getFirstChild(elRows[j].cells[dateCols[k]]);
+                                                if (elFirst && !JSHelper.isBlank(elFirst.value)) {
+                                                    JSHelper.setValueFormTableEditableCell2(elFirst, elFirst.value);
+                                                }
+                                            }
+                                        }
+
+                                    }
+                                    // Check non-primary key required fields
+                                    var elInputs = elRows[j].getElementsByTagName("input");
+                                    if (newTablePopulated && elInputs) {
+                                        for (var m = 0; m < elInputs.length; m++) {
+                                            var elName = elInputs[m].name;
+                                            if (elName.indexOf("cell") >= 0 && elName.indexOf("REQ") > 0) {
+                                                alert(JSHelper.MESSAGES["FORM_ERR_MSG_MISSING_REQ_FIELDS"]);
+                                                return false;
+                                            }
+                                        }
+                                    }
+
+                                    // Check non-primary key required fields (Select)
+                                    var elSelects = elRows[j].getElementsByTagName("select");
+                                    if (newTablePopulated && elSelects) {
+                                        for (var m = 0; m < elSelects.length; m++) {
+                                            var elName = elSelects[m].name;
+                                            if (elName.indexOf("cell") >= 0 && elName.indexOf("REQ") > 0) {
+                                                alert(JSHelper.MESSAGES["FORM_ERR_MSG_MISSING_REQ_FIELDS"]);
+                                                return false;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            //----------------------------------------------validation: start ---------------------------------
+                            AJAXHelper.WEB_APP_NAME = "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 1, 0);
+                            AJAXHelper.WEB_SERVICE = JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            AJAXHelper.PROXY_JSP = AJAXHelper.WEB_APP_NAME + "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            var lBool = true;
+                            var lEndD = ""
+                              , ltab = "";
+
+                            var lRecID = document.getElementById("tblCfgPayeeRecruitmentNew").rows[1].cells[2].firstChild.value;
+                            var lSt = document.getElementById("tblCfgPayeeRecruitmentNew").rows[1].cells[3].firstChild.value;
+                            var lEn = document.getElementById("tblCfgPayeeRecruitmentNew").rows[1].cells[4].firstChild.value;
+                            if (lRecID == "") {} else {
+                                if (lSt == "") {
+                                    alert("Please enter the start date");
+                                    lBool = false;
+                                    return false;
+                                }
+                                if (lEn == "") {
+                                    alert("Please enter the end date");
+                                    lBool = false;
+                                    return false;
+                                }
+                                var path = 'PayeeRecruitment'
+                                  , keyCode1 = payeeID
+                                  , keynum = 'keyone';
+                                var url = null;
+                                var serverURL = AJAXHelper.getServerURL();
+                                var WEB_SERVICE_VALIDATION_URL = JSHelper.getValueFormTableCell3("tblCfgWebService", 6, 0);
+                                var str = keynum + "/" + path + "/" + keyCode1 + "/mt/mt";
+                                url = serverURL + AJAXHelper.PROXY_JSP + "?" + WEB_SERVICE_VALIDATION_URL + "/" + str;
+                                var xmlHttp = AJAXHelper.getRequestObject();
+                                xmlHttp.open("GET", url, false);
+                                xmlHttp.send();
+                                lEndD = xmlHttp.responseXML.getElementsByTagName('EndDate')[0];
+                                ltab = "";
+                                if (lEndD == undefined || lEndD == null || lEndD == "") {} else {
+                                    var lEndD = xmlHttp.responseXML.getElementsByTagName('EndDate')[0].firstChild.nodeValue;
+                                    var lBo = lValid(lSt, lEndD, ltab, lEn);
+                                    if (lBo == false) {
+                                        lBool = false;
+                                    }
+                                }
+                                console.log(ltab);
+                                if (lBool == false) {
+                                    return false;
+                                }
+                            }
+                            //----------------------------------------------validation: end------------------------------------
+
+                            document.getElementById('webform_input').submit();
+                        }
+
+                        function validations() {
+                            for (var i = 0; i < JSHelper.TABLE_NAMES.length; i++) {
+                                var elTblRows = JSHelper.getTableRows(JSHelper.TABLE_NAMES[i]);
+
+                                if (JSHelper.TABLES[JSHelper.TABLE_NAMES[i]].DATE_COLS) {
+                                    var dateCols = JSHelper.TABLES[JSHelper.TABLE_NAMES[i]].DATE_COLS;
+                                    for (var j = 1; j < elTblRows.length - 1; j++) {
+                                        for (var k = 0; k < dateCols.length; k++) {
+                                            var elDate = elTblRows[j].cells[dateCols[k]].getElementsByTagName("input");
+                                            if (elDate[0]) {
+                                                elDate[0].addEventListener('change', function(e) {
+                                                    DateHelper.validateDate(e.srcElement);
+                                                }, false);
+                                                //( For Version Upgrade from version 7 to 9)
+                                            }
+                                        }
+                                    }
+                                }
+
+                                if (JSHelper.TABLES[JSHelper.TABLE_NAMES[i]].NONKEY_REQ_COLS) {
+                                    var nonKeyReqCols = JSHelper.TABLES[JSHelper.TABLE_NAMES[i]].NONKEY_REQ_COLS;
+                                    for (var j = 1; j < elTblRows.length - 1; j++) {
+                                        for (var k = 0; k < nonKeyReqCols.length; k++) {
+                                            var elInput = elTblRows[j].cells[nonKeyReqCols[k]].getElementsByTagName("input");
+                                            if (elInput[0]) {
+                                                elInput[0].style.backgroundColor = '#FFFDCA';
+                                                elInput[0].name += "_REQ";
+                                                // if filled in, this name will change, and remove the "_REQ"
+                                            }
+                                            var elSelect = elTblRows[j].cells[nonKeyReqCols[k]].getElementsByTagName("select");
+                                            if (elSelect[0]) {
+                                                elSelect[0].style.backgroundColor = '#FFFDCA';
+                                                elSelect[0].name += "_REQ";
+                                                // if filled in, this name will change, and remove the "_REQ"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        function layoutAdjustments() {
+                            // CSS didn't work for both IE7 and IE8
+                            document.getElementById("WebFormTitle").parentElement.style.verticalAlign = 'bottom';
+
+                            createMultiRow();
+                            multiEditRows();
+
+                            hideDefaultButtons();
+                            populateRecruitedBy();
+
+                        }
+
+                        function createMultiRow() {
+                            for (var i = 0; i < JSHelper.TABLE_NAMES_EDIT.length; i++) {
+                                JSHelper.TABLES[JSHelper.TABLE_NAMES_EDIT[i]].ORIG_NUM_ROWS[0] = JSHelper.getTableRows(JSHelper.TABLE_NAMES_EDIT[i]).length - 1;
+                            }
+
+                            // Person Data split into rows
+                            var splitCounter = 0;
+                            var origNumRows = JSHelper.getTableRows("tblCfgPayeeRecruitmentNew").length - 1;
+                            //JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 8, 26, 1, splitCounter++, origNumRows);
+                            //JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 14, 26, 8, splitCounter++, origNumRows);
+                            //JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 20, 26, 14, splitCounter++, origNumRows);
+                            //JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 26, 26, 20, splitCounter++, origNumRows);
+
+                            JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 8, 27, 1, splitCounter++, origNumRows);
+                            JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 14, 27, 8, splitCounter++, origNumRows);
+                            JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 20, 27, 14, splitCounter++, origNumRows);
+                            JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentNew", 26, 27, 20, splitCounter++, origNumRows);
+
+                            splitCounter = 0;
+                            origNumRows = JSHelper.getTableRows("tblCfgPayeeRecruitmentEdit").length - 1;
+                            if (origNumRows > 1) {
+                                JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentEdit", 8, 26, 1, splitCounter++, origNumRows);
+                                JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentEdit", 14, 26, 8, splitCounter++, origNumRows);
+                                JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentEdit", 20, 26, 14, splitCounter++, origNumRows);
+                                JSHelper.copyTableColsToNewRow("tblCfgPayeeRecruitmentEdit", 26, 26, 20, splitCounter++, origNumRows);
+                            }
+                        }
+
+                        function multiEditRows() {
+                            // For the Edit tables, if there are multiple start/end ranges, create a <SELECT> and show only one at a time
+                            var multiRowEditTables = ["tblCfgPayeeRecruitmentEdit"];
+                            for (var n = 0; n < multiRowEditTables.length; n++) {
+                                var keyCols = JSHelper.TABLES[multiRowEditTables[n]].KEY_COLS;
+                                var elTblRows = JSHelper.getTableRows(multiRowEditTables[n]);
+
+                                var arrKeyFields = [];
+                                for (var i = JSHelper.TABLES[multiRowEditTables[n]].ORIG_NUM_ROWS[0]; i > 0; i--) {
+                                    var key = '';
+                                    for (var j = 0; j < keyCols.length; j++) {
+                                        key += (j > 0 ? "~" : "") + JSHelper.removeSpaces(elTblRows[i].cells[keyCols[j]].innerHTML);
+                                    }
+                                    if (!JSHelper.isBlank(key.replace(/~/g, ''))) {
+                                        arrKeyFields.push(key);
+                                    }
+                                }
+
+                                if (arrKeyFields.length > 1) {
+                                    var newSelect = document.createElement("select");
+                                    newSelect.setAttribute("id", multiRowEditTables[n] + "SelectKey");
+                                    for (var j = 0; j < arrKeyFields.length; j++) {
+                                        newSelect.appendChild(JSHelper.createSelectOption(arrKeyFields[j], arrKeyFields[j].replace(/~/g, ': ')));
+                                    }
+                                    newSelect.onchange = function() {
+                                        editFormSelectChange(this);
+                                    }
+                                    ;
+
+                                    var elPrevTbl = document.getElementById(multiRowEditTables[n]).previousSibling.previousSibling;
+                                    var elRight = elPrevTbl.getElementsByTagName("div")[0];
+                                    elRight.appendChild(document.createTextNode(JSHelper.TABLES[multiRowEditTables[n]].MULTI_ROW_FILTER_STRING));
+                                    elRight.appendChild(newSelect);
+                                    editFormSelectChange(newSelect);
+                                }
+                            }
+                        }
+
+                        function editFormSelectChange(el) {
+                            var keyColVals = el.value.split('~');
+                            var tblName = el.id.replace(/SelectKey/, '');
+                            var tblKeyCols = JSHelper.TABLES[tblName].KEY_COLS;
+
+                            var elTblRows = JSHelper.getTableRows(tblName);
+                            var selectedRow;
+                            var i = 1;
+                            for (; i < JSHelper.TABLES[tblName].ORIG_NUM_ROWS[0]; i++) {
+                                var rowKeyVals = [];
+                                for (var j = 0; j < keyColVals.length; j++) {
+                                    rowKeyVals[j] = JSHelper.removeSpaces(elTblRows[i].cells[tblKeyCols[j]].innerHTML);
+                                }
+                                if (JSHelper.arraysEqual(keyColVals, rowKeyVals)) {
+                                    JSHelper.showElement(elTblRows[i]);
+                                    selectedRow = i;
+                                } else {
+                                    JSHelper.hideElement(elTblRows[i]);
+                                }
+                            }
+                            for (; i < elTblRows.length - 1; i++) {
+                                if (i % JSHelper.TABLES[tblName].ORIG_NUM_ROWS[0] > 0) {
+                                    (i % JSHelper.TABLES[tblName].ORIG_NUM_ROWS[0] == selectedRow) ? JSHelper.showElement(elTblRows[i]) : JSHelper.hideElement(elTblRows[i]);
+                                }
+                            }
+                        }
+
+                        // Added for Recruited By Dropdown 
+
+                        function populateRecruitedBy() {
+
+                            var RecruitedByList = {};
+                            var payeeIDPass = JSHelper.getValueFormTableCell3('tblPayeeId', 1, 0);
+                            var newSelect = document.createElement("select");
+                            newSelect.appendChild(JSHelper.createSelectOption("", ""));
+                            var serverURL = AJAXHelper.getServerURL();
+                            var url = serverURL + AJAXHelper.PROXY_JSP + "?" + AJAXHelper.WEB_SERVICE_URL_REC_BY + "/" + payeeIDPass;
+                            var xmlHttp = AJAXHelper.getRequestObject();
+                            xmlHttp.open("GET", url, false);
+                            xmlHttp.send();
+                            console.log(url);
+                            console.log(xmlHttp.responseXML);
+
+                            var recPayeeID = xmlHttp.responseXML.getElementsByTagName('PayeeID_');
+                            var recPayeeName = xmlHttp.responseXML.getElementsByTagName('FirstName');
+                            var recPayeeIDLength = recPayeeID.length;
+                            var payeeName = ""
+                              , payeeId = "";
+                            for (var i = 0; i <= recPayeeIDLength - 1; i++) {
+                                payeeId = recPayeeID[i].firstChild.nodeValue;
+                                if (recPayeeName[i].firstChild != null)
+                                    payeeName = recPayeeName[i].firstChild.nodeValue;
+                                if (payeeId != '&nbsp;' && payeeName != '&nbsp;') {
+                                    RecruitedByList[payeeId] = payeeName;
+                                    var newOption = JSHelper.createSelectOption(payeeId, payeeName);
+                                    newOption.text = payeeName + " (" + payeeId + ")";
+                                    newSelect.appendChild(newOption);
+                                }
+                            }
+
+                            var IDX_ReportingTo = [6, 7, 15];
+                            // var elTables = ["tblCfgPayeeRecruitmentEdit","tblCfgPayeeRecruitmentNew"];
+                            var elTables = ["tblCfgPayeeRecruitmentEdit"];
+                            for (var i = 0; i < elTables.length; i++) {
+                                var elTblRows = JSHelper.getTableRows(elTables[i]);
+                                for (var j = 1; j < elTblRows.length - 1; j++) {
+                                    for (var k = 0; k < IDX_ReportingTo.length; k++) {
+                                        var elSelect = elTblRows[j].cells[IDX_ReportingTo[k]].getElementsByTagName("select")[0];
+
+                                        if (elSelect) {
+                                            var thisSelect = newSelect.cloneNode(true);
+                                            //if(!RecruitedByList[elSelect.value] && elSelect.value){
+                                            if (elSelect.value) {
+                                                var newOption = JSHelper.createSelectOption(elSelect.value, elSelect.options[elSelect.selectedIndex].innerHTML);
+                                                newOption.text = elSelect.options[elSelect.selectedIndex].innerHTML + " (" + elSelect.value + ")";
+                                                newOption.text = newOption.text.substring(10);
+                                                //thisSelect.appendChild(newOption);
+                                                thisSelect.appendChild(newOption).setAttribute("selected", "selected");
+                                            }
+                                            thisSelect.name = elSelect.name;
+                                            var cellvalue = elSelect.name;
+                                            var value = cellvalue.substring(5);
+                                            var editvalue = "edit_" + value;
+                                            thisSelect.name = editvalue;
+                                            //thisSelect.onchange = elSelect.onchange;
+                                            thisSelect.value = elSelect.value;
+                                            thisSelect.style.width = "8em";
+                                            elSelect.parentNode.replaceChild(thisSelect, elSelect);
+                                        }
+                                    }
+                                }
+                            }
+
+                            /*	for(var i=0; i<elTables.length; i++) {
+			var elTblRows = JSHelper.getTableRows(elTables[i]);
+			
+			for(var j=1; j<elTblRows.length-1; j++) {
+				var elSelect = elTblRows[j].cells[IDX_ReportingTo].getElementsByTagName("select")[0];
+				
+				if(elSelect) {
+					var selOptions=elSelect.getElementsByTagName("option");					
+					var selRptOptionsLength=selOptions.length;
+					
+					for (var k = 0; k<= selRptOptionsLength-1; k++) {
+						 if(elSelect.options[k].text!="")
+						  elSelect.options[k].text= elSelect.options[k].text + " (" + elSelect.options[k].value + ")";
+					}
+							
+				} 
+			}
+		}   */
+
+                        }
+
+                        // End of Recruited By Dropdown
+
+                        /**************************
+ * General Helper Functions
+ **************************/
+                        {
+                            function JSHelper() {}
+
+                            JSHelper.MESSAGES = {
+                                FORM_ERR_MSG_NUMERIC: "Error: Please enter Numeric Values only.",
+                                FORM_ERR_MSG_DATE_FORMAT: "Error: All dates must be in ### format",
+                                FORM_ERR_MSG_SDATE_BEF_EDATE: "Error: Effective Date must be before Expiry Date",
+                                FORM_ERR_MSG_SDATE_EDATE_REQ: "Error: Effective Date and Expiry Date must be populated",
+                                FORM_ERR_MSG_MISSING_KEY_FIELDS: "Error: Missing key fields in table '###'",
+                                FORM_ERR_MSG_MISSING_REQ_FIELDS: "Error: Please enter a value for all Required fields (marked '*')",
+                                FORM_MSG_CURR_AGENT: "Currently viewing Agent '###' (ID: ***)",
+                                FORM_MSG_CURR_DATE_FORMAT: "Based on your browser settings, enter dates as '###'",
+                                FORM_MSG_NAVIGATE: "Navigate to another page"
+                            };
+
+                            JSHelper.TABLE_NAMES_EDIT = ["tblCfgPayeeRecruitmentEdit"];
+                            JSHelper.TABLE_NAMES_NEW = ["tblCfgPayeeRecruitmentNew"];
+                            JSHelper.TABLE_NAMES = JSHelper.TABLE_NAMES_EDIT.concat(JSHelper.TABLE_NAMES_NEW);
+                            JSHelper.TABLES = {
+                                "tblCfgPayeeRecruitmentNew": {
+                                    "KEY_COLS": [2, 3],
+                                    "NONKEY_REQ_COLS": [4],
+                                    "COLS_TO_HIDE": [1],
+                                    "DATE_COLS": [3, 4, 5],
+                                    "START_END_DATE_COLS": [3, 4]
+                                },
+                                "tblCfgPayeeRecruitmentEdit": {
+                                    "KEY_COLS": [2, 3],
+                                    "NONKEY_REQ_COLS": [4],
+                                    "COLS_TO_HIDE": [1],
+                                    "DATE_COLS": [3, 4, 5],
+                                    "ORIG_NUM_ROWS": [0],
+                                    "START_END_DATE_COLS": [3, 4],
+                                    "MULTI_ROW_FILTER_STRING": "Filter by Recruitment ID/Effective Date: "
+                                }
+                            };
+
+                            JSHelper.removeSpaces = function(elStr) {
+                                return elStr ? elStr.replace(/^\s+|\s+$/g, '') : '';
+                            }
+
+                            JSHelper.isBlank = function(elStr) {
+                                if (elStr) {
+                                    elStr = elStr.replace(/^\s+|\s+$/g, '');
+                                    return elStr == '' || elStr == '&nbsp;';
+                                }
+                                return true;
+                            }
+
+                            JSHelper.isNumeric = function(value) {
+                                var numericFormat = /^\d+$/;
+                                if (numericFormat.test(value)) {
+                                    return true;
+                                } else {
+                                    alert(JSHelper.MESSAGES["FORM_ERR_MSG_NUMERIC"]);
+                                    return false;
+                                }
+                            }
+
+                            JSHelper.arraysEqual = function(arr1, arr2) {
+                                if (arr1.length != arr2.length) {
+                                    return false;
+                                }
+                                for (var i = 0; i < arr1.length; i++) {
+                                    if (arr1[i] != arr2[i]) {
+                                        return false;
+                                    }
+                                }
+                                return true;
+                            }
+
+                            JSHelper.showElement = function(el) {
+                                if (el) {
+                                    el.style.display = "table-row";
+                                }
+                            }
+
+                            JSHelper.hideElement = function(el) {
+                                if (el) {
+                                    el.style.display = "none";
+                                }
+                            }
+
+                            JSHelper.hideTableColumns = function() {
+                                var elTables = JSHelper.TABLE_NAMES;
+                                for (var i = 0; i < elTables.length; i++) {
+                                    var elRows = JSHelper.getTableRows(elTables[i]);
+
+                                    var colIdx = JSHelper.TABLES[elTables[i]].COLS_TO_HIDE;
+                                    for (var j = 0; j < elRows.length; j++) {
+                                        for (var k = 0; k < colIdx.length; k++) {
+                                            JSHelper.hideElement(elRows[j].cells[colIdx[k]]);
+                                        }
+                                    }
+                                }
+                            }
+
+                            // If any RowForm table is empty, hide the section
+                            JSHelper.hideEmptyEditRows = function() {
+                                for (var n = 0; n < JSHelper.TABLE_NAMES_EDIT.length; n++) {
+                                    var elTblRows = JSHelper.getTableRows(JSHelper.TABLE_NAMES_EDIT[n]);
+                                    var keyCols = JSHelper.TABLES[JSHelper.TABLE_NAMES_EDIT[n]].KEY_COLS;
+
+                                    var isEmpty = false;
+                                    for (var j = 0; j < keyCols.length; j++) {
+                                        if (JSHelper.isBlank(elTblRows[1].cells[keyCols[j]].innerHTML)) {
+                                            isEmpty = true;
+                                            break;
+                                        }
+                                    }
+                                    if (isEmpty) {
+                                        var elTbl = document.getElementById(JSHelper.TABLE_NAMES_EDIT[n]);
+                                        elTbl.style.display = "none";
+                                        elTbl.previousElementSibling.style.display = "none";
+                                        // the header DIV
+                                        JSHelper.TABLES[JSHelper.TABLE_NAMES_EDIT[n]].ORIG_NUM_ROWS[0] = 0;
+                                    }
+                                }
+                            }
+
+                            JSHelper.getTableRows = function(tableID) {
+                                var elTable = document.getElementById(tableID);
+                                if (elTable) {
+                                    return elTable.getElementsByTagName('tr');
+                                } else {
+                                    return null;
+                                }
+                            }
+
+                            JSHelper.getValueFormTableCell2 = function(elTblRow, fieldIndex) {
+                                if (elTblRow && elTblRow.cells[fieldIndex]) {
+                                    var elCell = elTblRow.cells[fieldIndex];
+                                    if (elCell != undefined) {
+                                        return JSHelper.removeSpaces(elCell.innerHTML);
+                                    }
+                                } else {
+                                    return null;
+                                }
+                            }
+
+                            JSHelper.getValueFormTableCell3 = function(tableID, fieldIndex, rowNumber) {
+                                var elRows = JSHelper.getTableRows(tableID);
+                                if (elRows && elRows[rowNumber].cells[fieldIndex]) {
+                                    var elCell = elRows[rowNumber].cells[fieldIndex];
+                                    if (elCell != undefined) {
+                                        return JSHelper.removeSpaces(elCell.innerHTML);
+                                    }
+                                } else {
+                                    return null;
+                                }
+                            }
+
+                            JSHelper.getValueFormTableEditableCell2 = function(elTblRow, fieldIndex) {
+                                if (elTblRow && elTblRow.cells[fieldIndex]) {
+                                    var elCell = elTblRow.cells[fieldIndex].firstChild;
+                                    if (elCell != undefined) {
+                                        return JSHelper.removeSpaces(elCell.value);
+                                    }
+                                } else {
+                                    return null;
+                                }
+                            }
+
+                            JSHelper.getValueFormTableEditableCell3 = function(tableID, fieldIndex, rowNumber) {
+                                var elRows = JSHelper.getTableRows(tableID);
+                                if (elRows && elRows[rowNumber].cells[fieldIndex]) {
+                                    var elCell = elRows[rowNumber].cells[fieldIndex].firstChild;
+                                    if (elCell != undefined) {
+                                        return JSHelper.removeSpaces(elCell.value);
+                                    }
+                                } else {
+                                    return null;
+                                }
+                            }
+
+                            JSHelper.setValueFormTableEditableCell4 = function(tableID, fieldIndex, rowNumber, val) {
+                                var elRows = JSHelper.getTableRows(tableID);
+                                if (elRows && elRows[rowNumber].cells[fieldIndex]) {
+                                    var elCell = elRows[rowNumber].cells[fieldIndex].firstChild;
+                                    if (elCell != undefined && elCell.name) {
+                                        elCell.value = val;
+                                        elCell.name = elCell.name.replace(/cell/, 'edit');
+                                    }
+                                }
+                            }
+
+                            JSHelper.setValueFormTableEditableCell3 = function(elTblRow, fieldIndex, val) {
+                                if (elTblRow && elTblRow.cells[fieldIndex]) {
+                                    var elCell = elTblRow.cells[fieldIndex].firstChild;
+                                    if (elCell != undefined && elCell.name) {
+                                        elCell.value = val;
+                                        elCell.name = elCell.name.replace(/cell/, 'edit');
+                                    }
+                                }
+                            }
+
+                            JSHelper.setValueFormTableEditableCell2 = function(elCell, val) {
+                                if (elCell != undefined && elCell.name) {
+                                    elCell.value = val;
+                                    elCell.name = elCell.name.replace(/cell/, 'edit');
+                                    elCell.onchange();
+                                }
+                            }
+
+                            JSHelper.getFirstChild = function(obj) {
+                                var elFirst = obj.firstChild;
+                                while (elFirst && elFirst.nodeType != 1) {
+                                    elFirst = elFirst.nextSibling;
+                                }
+                                return elFirst;
+                            }
+
+                            /*Upgrade Changes Begin - Balaji A */
+
+                            JSHelper.getLastChild = function(obj) {
+                                var elLast = obj.lastChild;
+                                while (elLast && elLast.nodeType != 1) {
+                                    elLast = elFirst.previousSibling;
+                                }
+                                return elLast;
+                            }
+
+                            JSHelper.removeChild = function(obj, child) {
+                                if (child) {
+                                    obj.removeChild(child);
+                                }
+                            }
+
+                            JSHelper.stripTextNodes = function(obj) {
+                                if (!obj || !obj.childNodes) {
+                                    return;
+                                }
+                                for (var n = 0; n < obj.childNodes.length; n++) {
+                                    if (obj.childNodes[n].nodeType != 1) {
+                                        obj.removeChild(obj.childNodes[n]);
+                                        n--;
+                                    }
+                                }
+                            }
+
+                            JSHelper.copyTableColsToNewRow = function(tblId, colIdx1, colIdx2, tblStartColIdx, splitCounter, origNumRows) {
+                                var elRows = JSHelper.getTableRows(tblId);
+                                var tblParent = JSHelper.getFirstChild(document.getElementById(tblId));
+                                JSHelper.stripTextNodes(tblParent);
+
+                                var lastChild = tblParent.removeChild(JSHelper.getLastChild(tblParent));
+
+                                var headerIdx = splitCounter * origNumRows;
+                                var origHeaderRow = tblParent.childNodes[headerIdx];
+                                JSHelper.stripTextNodes(origHeaderRow);
+
+                                var newHeaderRow = origHeaderRow.cloneNode(true);
+                                tblParent.appendChild(newHeaderRow);
+
+                                // origNumRows includes both header and data rows
+                                var origFormRows = [];
+                                var newFormRows = [];
+
+                                for (var i = 0; i < origNumRows - 1; i++) {
+                                    origFormRows[i] = tblParent.childNodes[headerIdx + i + 1];
+                                    JSHelper.stripTextNodes(origFormRows[i]);
+
+                                    newFormRows[i] = origFormRows[i].cloneNode(true);
+
+                                    // clone loses the values in a <SELECT>
+                                    for (var j = 0; j < origFormRows[i].childNodes.length; j++) {
+                                        var elFirstChild = JSHelper.getFirstChild(origFormRows[i].childNodes[j]);
+                                        if (elFirstChild && elFirstChild.type == 'select-one') {
+                                            JSHelper.getFirstChild(newFormRows[i].childNodes[j]).value = elFirstChild.value;
+                                        }
+                                    }
+                                    tblParent.appendChild(newFormRows[i]);
+                                }
+                                tblParent.appendChild(lastChild);
+
+                                // Remove form elements from original rows
+                                for (var i = 0; i <= (colIdx2 - colIdx1); i++) {
+                                    origHeaderRow.childNodes[colIdx1 + i].removeChild(JSHelper.getFirstChild(origHeaderRow.childNodes[colIdx1 + i]));
+                                    for (var j = 0; j < origNumRows - 1; j++) {
+                                        JSHelper.removeChild(origFormRows[j].childNodes[colIdx1 + i], JSHelper.getFirstChild(origFormRows[j].childNodes[colIdx1 + i]));
+                                    }
+                                }
+
+                                // Remove form elements from new rows that are still in the original rows
+                                for (var i = tblStartColIdx; i < colIdx1; i++) {
+                                    JSHelper.removeChild(newHeaderRow.childNodes[i], JSHelper.getFirstChild(newHeaderRow.childNodes[i]));
+                                    newHeaderRow.childNodes[i].style.display = 'none';
+                                    for (var j = 0; j < origNumRows - 1; j++) {
+                                        JSHelper.removeChild(newFormRows[j].childNodes[i], JSHelper.getFirstChild(newFormRows[j].childNodes[i]));
+                                        newFormRows[j].childNodes[i].style.display = 'none';
+                                    }
+                                }
+                            }
+
+                            /*
+	JSHelper.copyTableColsToNewRow = function(tblId,colIdx1,colIdx2,tblStartColIdx,splitCounter,origNumRows) {
+		var elRows = JSHelper.getTableRows(tblId);
+		var tblParent = document.getElementById(tblId).childNodes[0];
+		//var lastChild = tblParent.removeChild(tblParent.lastChild);( For Version Upgrade from version 7 to 9)
+
+		var headerIdx = splitCounter * origNumRows;
+		var origHeaderRow = tblParent.childNodes[headerIdx];
+		var newHeaderRow = origHeaderRow.cloneNode(true);
+		tblParent.appendChild(newHeaderRow);
+
+		// origNumRows includes both header and data rows
+		var origFormRows = []; 
+		var newFormRows = []; 
+
+		for(var i=0; i<origNumRows-1; i++) {
+			origFormRows[i] = tblParent.childNodes[headerIdx+i+1];
+			newFormRows[i] = origFormRows[i].cloneNode(true);
+
+			// clone loses the values in a <SELECT>
+			for(var j=0; j<origFormRows[i].childNodes.length; j++) {
+				if(origFormRows[i].childNodes[j].firstChild && origFormRows[i].childNodes[j].firstChild.type == 'select-one') {
+					newFormRows[i].childNodes[j].firstChild.value = origFormRows[i].childNodes[j].firstChild.value;
+				}
+			}
+			tblParent.appendChild(newFormRows[i]);
+		}
+		//tblParent.appendChild(lastChild); ( For Version Upgrade from version 7 to 9)
+
+		// Remove form elements from original rows
+		for(var i=0; i<=(colIdx2-colIdx1); i++) {
+			origHeaderRow.childNodes[colIdx1+i].removeChild(origHeaderRow.childNodes[colIdx1+i].firstChild);
+			for(var j=0; j<origNumRows-1; j++) {
+				origFormRows[j].childNodes[colIdx1+i].removeChild(origFormRows[j].childNodes[colIdx1+i].firstChild);
+			}
+		}
+		// Remove form elements from new rows that are still in the original rows
+		for(var i=tblStartColIdx; i<colIdx1; i++) {
+			newHeaderRow.childNodes[i].removeChild(newHeaderRow.childNodes[i].firstChild);
+			newHeaderRow.childNodes[i].style.display = 'none';
+			for(var j=0; j<origNumRows-1; j++) {
+				newFormRows[j].childNodes[i].removeChild(newFormRows[j].childNodes[i].firstChild);
+				newFormRows[j].childNodes[i].style.display = 'none';
+			}
+		}
+	}
+*/
+                            /*Upgrade Changes End - Balaji A*/
+
+                            JSHelper.createSelectOption = function(optVal, optText) {
+                                var newOption = document.createElement("option");
+                                newOption.setAttribute("value", optVal);
+                                newOption.setAttribute("text", optText);
+                                newOption.appendChild(document.createTextNode(optText));
+                                return newOption;
+
+                            }
+
+                            // TODO: Implement	
+                            JSHelper.localizeErrorMessages = function() {// reference hidden table
+                            // JSHelper.ERROR_MSGS. .. 
+                            }
+
+                            // If the user does not fill in the numeric field, set to 0 onSubmit
+                            JSHelper.markNumericFields = function() {
+                                var elTables = JSHelper.TABLE_NAMES_NEW;
+                                for (var i = 0; i < elTables.length; i++) {
+                                    var elRows = JSHelper.getTableRows(elTables[i]);
+                                    var numericCols = JSHelper.TABLES[elTables[i]].NUMERIC_COLS;
+                                    if (numericCols) {
+                                        for (var j = 1; j < elRows.length - 1; j++) {
+                                            for (var k = 0; k < numericCols.length; k++) {
+                                                elRows[j].cells[numericCols[k]].firstChild.role = "NUMERIC";
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            JSHelper.addNavigationLinks = function() {
+                                var elDiv = document.getElementById("divNavigate");
+                                var baseURL = "../webforms/index.html?";
+
+                                var newSelect = document.createElement("select");
+                                newSelect.appendChild(JSHelper.createSelectOption('', JSHelper.MESSAGES["FORM_MSG_NAVIGATE"]));
+                                newSelect.appendChild(JSHelper.createSelectOption('', '--------------------------------'));
+
+                                var elTblRows = JSHelper.getTableRows("tblWebForms");
+                                var arrLinks = [];
+                                for (var j = 0; j < elTblRows.length - 1; j++) {
+                                    var webFormID = JSHelper.getValueFormTableCell3("tblWebForms", 1, j);
+                                    var webFormName = JSHelper.getValueFormTableCell3("tblWebForms", 2, j);
+                                    var payeeIDFilter = JSHelper.getValueFormTableCell3("tblWebForms", 3, j);
+                                    var sortOrder = ~~JSHelper.getValueFormTableCell3("tblWebForms", 4, j);
+                                    sortOrder = (sortOrder < 10) ? '0' + sortOrder : sortOrder + '';
+
+                                    var urlLinkParam = "L_FormID=" + webFormID + "&L_" + payeeIDFilter + "=" + payeeID;
+                                    arrLinks.push(JSHelper.createSelectOption(urlLinkParam, sortOrder + ' - ' + webFormName));
+                                }
+
+                                arrLinks.sort(function(a, b) {
+                                    return a.getAttribute('text') > b.getAttribute('text') ? 1 : -1;
+                                });
+                                for (var i = 0; i < arrLinks.length; i++) {
+                                    newSelect.appendChild(arrLinks[i]);
+                                }
+
+                                newSelect.onchange = function() {
+                                    if (this.value != '')
+                                        location.href = baseURL + this.value;
+                                }
+                                ;
+                                elDiv.appendChild(newSelect);
+                            }
+
+                            JSHelper.addCurrentUserText = function(str) {
+                                var elCurrUser = document.createTextNode(str);
+                                document.getElementById("divCurrentPayee").appendChild(elCurrUser);
+                                document.getElementById("divCurrentPayee").appendChild(document.createElement("br"));
+                            }
+
+                            JSHelper.setValueFormTableEditableCellDate = function(tableID, fieldIndex, elTblRow, val) {
+                                var elRows = JSHelper.getTableRows(tableID);
+                                if (elRows && elRows[elTblRow].cells[fieldIndex]) {
+                                    var elCell = elRows[elTblRow].cells[fieldIndex];
+                                    elCell = JSHelper.getFirstChild(elCell);
+                                    if (elCell.value == null || elCell.value == "") {
+                                        elCell.value = val;
+                                        //elCell.name = elCell.name.replace(/cell/,'edit');
+                                        //elCell.fireEvent('onchange');
+                                        //return elCell.value;
+                                    }
+                                }
+                            }
+                        }
+
+                        /**************************
+ * Date Helper Functions
+ **************************/
+                        {
+                            function DateHelper() {}
+
+                            DateHelper.DATE_TEST_FORMAT_MAP = {
+                                "2012/10/11": {
+                                    STR_DATE_FORMAT: "YYYY/MM/DD",
+                                    RE_DATE_FORMAT: /^\d{4}\/\d{1,2}\/\d{1,2}$/,
+                                    IDX_YEAR: 0,
+                                    IDX_MONTH: 1,
+                                    IDX_DAY: 2
+                                },
+                                "10/11/2012": {
+                                    STR_DATE_FORMAT: "MM/DD/YYYY",
+                                    RE_DATE_FORMAT: /^\d{1,2}\/\d{1,2}\/\d{4}$/,
+                                    IDX_YEAR: 2,
+                                    IDX_MONTH: 0,
+                                    IDX_DAY: 1
+                                },
+                                "11/10/2012": {
+                                    STR_DATE_FORMAT: "DD/MM/YYYY",
+                                    RE_DATE_FORMAT: /^\d{1,2}\/\d{1,2}\/\d{4}$/,
+                                    IDX_YEAR: 2,
+                                    IDX_MONTH: 1,
+                                    IDX_DAY: 0
+                                }
+                            };
+
+                            DateHelper.getDateObj = function(strDate) {
+                                var dateComponents = strDate.split("/");
+                                var origYear = ~~dateComponents[dateFormat.IDX_YEAR];
+                                var origMonth = ~~dateComponents[dateFormat.IDX_MONTH];
+                                var origDay = ~~dateComponents[dateFormat.IDX_DAY];
+                                return new Date(origYear,origMonth - 1,origDay,0,0,0,0);
+                            }
+
+                            DateHelper.checkDateFormat = function(strDate) {
+                                if (dateFormat.RE_DATE_FORMAT.test(strDate)) {
+                                    var dateComponents = strDate.split("/");
+                                    var origYear = ~~dateComponents[dateFormat.IDX_YEAR];
+                                    var origMonth = ~~dateComponents[dateFormat.IDX_MONTH];
+                                    var origDay = ~~dateComponents[dateFormat.IDX_DAY];
+
+                                    var parsedDate = new Date(origYear,origMonth - 1,origDay,0,0,0,0);
+                                    if (origYear != parsedDate.getFullYear() || origMonth != parsedDate.getMonth() + 1 || origDay != parsedDate.getDate()) {
+                                        return false;
+                                    }
+                                } else {
+                                    return false;
+                                }
+                                return true;
+                            }
+
+                            DateHelper.validateDate = function(elDate) {
+                                if (!elDate || JSHelper.isBlank(elDate.value)) {
+                                    return;
+                                }
+
+                                if (!DateHelper.checkDateFormat(elDate.value)) {
+                                    alert(JSHelper.MESSAGES["FORM_ERR_MSG_DATE_FORMAT"]);
+                                    elDate.focus();
+                                    return;
+                                }
+                            }
+
+                            DateHelper.checkStartEndDate = function(tblId, rowIdx, arrStartEndDateCols) {
+                                if (!arrStartEndDateCols) {
+                                    return true;
+                                }
+
+                                var IDX_StartDate = arrStartEndDateCols[0]
+                                  , IDX_EndDate = arrStartEndDateCols[1];
+
+                                // If an Edit table, then the Start Date will already be filled in, and will NOT be in an <INPUT> element
+                                var isNewTable = tblId.indexOf('New') > 0;
+                                var tblRow = JSHelper.getTableRows(tblId)[rowIdx];
+
+                                var strStartDate = isNewTable ? JSHelper.getValueFormTableEditableCell2(tblRow, IDX_StartDate) : JSHelper.getValueFormTableCell2(tblRow, IDX_StartDate);
+                                var strEndDate = JSHelper.getValueFormTableEditableCell2(tblRow, IDX_EndDate);
+
+                                if (!JSHelper.isBlank(strStartDate) && !JSHelper.isBlank(strEndDate)) {
+                                    if (!DateHelper.dateCompare(strStartDate, strEndDate)) {
+                                        if (isNewTable) {
+                                            tblRow.cells[IDX_StartDate].firstChild.style.color = 'red';
+                                        } else {
+                                            tblRow.cells[IDX_StartDate].style.color = 'red';
+                                        }
+                                        tblRow.cells[IDX_EndDate].firstChild.style.color = 'red';
+                                        return false;
+                                    } else {
+                                        if (isNewTable) {
+                                            tblRow.cells[IDX_StartDate].firstChild.style.color = 'black';
+                                        } else {
+                                            tblRow.cells[IDX_StartDate].style.color = 'black';
+                                        }
+                                        tblRow.cells[IDX_EndDate].firstChild.style.color = 'black';
+                                        return true;
+                                    }
+                                } else {
+                                    alert(JSHelper.MESSAGES["FORM_ERR_MSG_SDATE_EDATE_REQ"]);
+                                    return false;
+                                }
+                            }
+
+                            DateHelper.dateCompare = function(strStartDate, strEndDate) {
+                                var startDate = DateHelper.getDateObj(strStartDate);
+                                var endDate = DateHelper.getDateObj(strEndDate);
+                                if (startDate > endDate) {
+                                    alert(JSHelper.MESSAGES["FORM_ERR_MSG_SDATE_BEF_EDATE"]);
+                                    return false;
+                                } else {
+                                    return true;
+                                }
+                            }
+
+                            // Test Date is Oct 11, 2012
+                            DateHelper.determineDateFormat = function(strTestDate) {
+                                return DateHelper.DATE_TEST_FORMAT_MAP[strTestDate];
+                            }
+
+                            // Auto populate start date to Today's date	
+                            DateHelper.getCurrentDateObj = function(currentDate) {
+                                var Today = new Date();
+                                var dd = Today.getDate();
+                                var mm = Today.getMonth() + 1;
+                                //January is 0!
+                                var yyyy = Today.getFullYear();
+                                if (dd < 10) {
+                                    dd = '0' + dd;
+                                }
+
+                                if (mm < 10) {
+                                    mm = '0' + mm;
+                                }
+                                Today = mm + '/' + dd + '/' + yyyy;
+                                return Today
+                            }
+
+                        }
+
+                        /**************************
+ * General Helper Functions
+ **************************/
+                        {
+                            function AJAXHelper() {}
+                            AJAXHelper.WEB_APP_NAME = "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 1, 0);
+                            AJAXHelper.WEB_SERVICE = JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            AJAXHelper.PROXY_JSP = AJAXHelper.WEB_APP_NAME + "/" + JSHelper.getValueFormTableCell3("tblCfgWebService", 2, 0);
+                            AJAXHelper.WEB_SERVICE_URL_REC_BY = JSHelper.getValueFormTableCell3("tblCfgWebService", 3, 0);
+                            AJAXHelper.getServerURL = function() {
+                                var currURL = location.href;
+                                return currURL.substring(0, currURL.indexOf(AJAXHelper.WEB_APP_NAME + "/"));
+                            }
+
+                            AJAXHelper.getRequestObject = function() {
+                                // code for IE7+, Firefox, Chrome, Opera, Safari
+                                if (window.XMLHttpRequest) {
+                                    return new XMLHttpRequest();
+                                } else {
+                                    // code for IE6, IE5	
+                                    return new ActiveXObject("Microsoft.XMLHTTP");
+                                }
+
+                            }
+                        }
+
+                        //  ENd of Recruited by Dropdown
+                    </SCRIPT>
+                    <STYLE>
+                        .ZVaricentForm {
+                            border: 2px solid black;
+                        }
+
+                        .RowTable DIV {
+                            padding: 5px;
+                            background-color: #DDDDDD;
+                            font-weight: bold;
+                            text-align: center;
+                        }
+
+                        .RowTable INPUT, SELECT {
+                            margin-left: 5px;
+                        }
+
+                        .RowTable TD {
+                            text-align: center;
+                        }
+
+                        .action_button {
+                            font-weight: bold;
+                            text-align: center;
+                            cursor: hand;
+                        }
+
+                        .TableMainHeader {
+                            height: 20px;
+                            padding: 5px;
+                            background-color: #8899BB;
+                            font-weight: bold;
+                            color: #FFFFFF;
+                            width: 1020px;
+                            vertical-align: bottom;
+                            position: relative;
+                        }
+
+                        #WebFormTitle {
+                            text-align: left;
+                            font: bold 24px Calibri;
+                            color: #003592;
+                            width: 100%;
+                        }
+
+                        #WebFormTitleBorder {
+                            border-top: 2px solid black;
+                        }
+
+                        TABLE, SELECT, INPUT {
+                            font-family: Calibri;
+                            font-size: 9.75pt;
+                        }
+
+                        HR {
+                            width: 10px;
+                            visibility: hidden;
+                        }
+
+                        TEXTAREA {
+                            font-family: Calibri;
+                            font-size: 9.75pt;
+                        }
+
+                        #confidential {
+                            font-size: 10pt;
+                            font-weight: bold;
+                        }
+
+                        #button_export {
+                            display: none;
+                        }
+
+                        #divCurrentPayee {
+                            color: red;
+                        }
+
+                        .floatRight {
+                            vertical-align: middle;
+                        }
+
+                        .floatLeft {
+                            padding-top: 10px;
+                        }
+
+                        select {
+                            display: inline-block;
+                            overflow: hidden;
+                            z-index: -1;
+                        }
+
+                        .none {
+                            display: none;
+                        }
+
+                        .searchpayee {
+                            width: 150px;
+                        }
+
+                        #searchDevManagid, #searchReffdid, #searchRecruitid {
+                            position: absolute;
+                            z-index: 99;
+                            margin-top: 17px;
+                            margin-left: -154px;
+                        }
+                    </STYLE>
+                    <script nonce="q4XY69XPm0AE2l4BzFiqAA=="></script>
+                    <div id="form">
+                        <form id="webform_input" method="post" action="/zvaricentuat2indint/webforms/edit.do">
+                            <input type="hidden" name="id" value="31"/>
+                            <input type="hidden" name="redirectID" value=""/>
+                            <input type="hidden" name="redirectFilterValues" value=""/>
+                            <input type="hidden" name="token" value="jMk0DS9dQxOzz0B7QHasFg=="/>
+                            <input type="hidden" name="resultRevision" value="1149796363"/>
+                            <input type="hidden" name="systemDate" value="29/11/2026"/>
+                            <input type="hidden" id="isXLSXExport" name="isXLSXExport" value="false"/>
+                            <input type="hidden" id="isGLEdit" name="isGLEdit" value="false"/>
+                            <input type="hidden" id="pageLocale" name="pageLocale" value="en_US"/>
+                            <!-- send back the list of filter ids and corresponding filter values -->
+                            <!-- Tabbing removed from loop to prevent extra whitespace in html -->
+                            <input type="hidden" name="filterIds" value="2"/>
+                            <!-- Tabbing removed from loop to prevent extra whitespace in html -->
+                            <input type="hidden" name="filterValues" value="61028758"/>
+                            <table cellspacing="0" id="webform_table">
+                                <!-- Tabbing removed from loop to prevent extra whitespace in html -->
+                                <tr>
+                                    <td class="webform_cell_style_1032"></TD>
+                                </TR>
+                            </TABLE>
+                            <TABLE WIDTH=1030>
+                                <TR>
+                                    <TD>
+                                        <TABLE CLASS="ZVaricentForm" WIDTH=100%>
+                                            <TR>
+                                                <TD>
+                                                    <HR/>
+                                                </td>
+                                                <td colspan="7" class="webform_cell_style_1032">
+                                                    <DIV ID="WebFormTitle">
+                                                        <P STYLE="line-height:25px">» Agent Profile Management - Recruitment Details</P>
+                                                    </DIV>
+                                                </td>
+                                                <td class="webform_cell_style_1032">
+                                                    <DIV STYLE="text-align:right;width:100%">
+                                                        <img src="../images/ZurichNewLogo.png" alt="ZurichLogo" align=right/>
+                                                    </DIV>
+                                                </td>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD>
+                                                    <HR/>
+                                                </TD>
+                                            </TR>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD COLSPAN=9 ID="WebFormTitleBorder" ALIGN=RIGHT>
+                                                    <TABLE WIDTH=100%>
+                                                        <TR>
+                                                            <TD ALIGN=LEFT WIDTH=50% ID="divCurrentPayee"/>
+                                                            <TD ALIGN=RIGHT ID="divNavigate"/>
+                                                        </TR>
+                                                    </TABLE>
+                                                </TD>
+                                                <TD></TD>
+                                            </TR>
+                                            <TR>
+                                                <TD></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD></TD>
+                                            </TR>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD COLSPAN=9>
+                                                    <DIV CLASS="TableMainHeader">Enter new Recruitment Details</DIV>
+                                                    <TABLE CLASS="RowTable" ID="tblCfgPayeeRecruitmentNew">
+                                                        <TR>
+                                                            <TD></td>
+                                                            <td class="webform_cell_style_688"></td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">
+Recruitment ID*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Effective Start Date*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Effective End Date*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Hire Date</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruited By</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Referred By</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">User Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruitment Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Final Recommendation</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruitment PIC</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Business Title</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Medical Checkup</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Batch of Hire</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Development Manager</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">DESC(+)</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">DESC(-)</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Characteristic</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Profile</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">FA Type</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Attitude</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Activity</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Appearance</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Final Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Job Reference</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Job Reference Remark</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_688">
+                                                                <DIV STYLE="width:150px">Search Recruited By</DIV>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="webform_cell_style_1032"></td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_0_" style="width: 8em; text-align: center; background-color: #fffdca;" data-csp-rename="edit_16064_0_0_">
+                                                                        <option value="" selected></option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_1_" style="width: 8em; text-align: center; background-color: #fffdca;" type="text" value="" data-csp-rename="edit_16064_0_1_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_2_" style="width: 8em; text-align: center; background-color: #fffdca;" type="text" value="" data-csp-rename="edit_16064_0_2_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_3_" style="width: 8em; text-align: center; " type="text" value="" data-csp-rename="edit_16064_0_3_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_4_" style="width: 8em; text-align: center; " type="text" value="" data-csp-rename="edit_16064_0_4_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_5_" style="width: 16em; text-align: center; " data-csp-rename="edit_16064_0_5_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="60000002">(60000002) Bank Mayapada</option>
+                                                                        <option value="60000003">(60000003) Jakarta Mayapada Tower</option>
+                                                                        <option value="60000004">(60000004) Jakarta Panglima Polim</option>
+                                                                        <option value="SMR27">(SMR27) amaZone Agency</option>
+                                                                        <option value="SMR28">(SMR28) amaZone Ultimate</option>
+                                                                        <option value="SMR29">(SMR29) amaZone King</option>
+                                                                        <option value="SMR30">(SMR30) amaZone Jaya</option>
+                                                                        <option value="SMR32">(SMR32) amaZone Jaya 2</option>
+                                                                        <option value="SMR33">(SMR33) amaZone God</option>
+                                                                        <option value="SMR34">(SMR34) amaZone Squad</option>
+                                                                        <option value="SMR35">(SMR35) amaZone Jaya 3</option>
+                                                                        <option value="SMR36">(SMR36) amaZone Jaya 4</option>
+                                                                        <option value="SMR37">(SMR37) amaZone Ultimate 1 (Old)</option>
+                                                                        <option value="SMR38">(SMR38) amaZone Jaya 5</option>
+                                                                        <option value="SMR39">(SMR39) amaZone Jaya 6</option>
+                                                                        <option value="SMR40">(SMR40) amaZone Srikandi</option>
+                                                                        <option value="SMR41">(SMR41) amaZone Prime</option>
+                                                                        <option value="SMR42">(SMR42) amaZone Prime 1</option>
+                                                                        <option value="SMR43">(SMR43) amaZone Prime 2</option>
+                                                                        <option value="SMR44">(SMR44) amaZone Prime 3</option>
+                                                                        <option value="SMR45">(SMR45) amaZone Ultimate 4</option>
+                                                                        <option value="SMR46">(SMR46) amaZone Baruna</option>
+                                                                        <option value="SMR47">(SMR47) Starfish Diamond</option>
+                                                                        <option value="SMR48">(SMR48) amaZone Kingdom</option>
+                                                                        <option value="SMR49">(SMR49) amaZone Jaya 7</option>
+                                                                        <option value="SMR50">(SMR50) amaZone Jaya 8</option>
+                                                                        <option value="SMR51">(SMR51) amaZone Prime Diamond</option>
+                                                                        <option value="SMR52">(SMR52) Amazone Prime Future</option>
+                                                                        <option value="SMR53">(SMR53) Amazing 16</option>
+                                                                        <option value="SMR54">(SMR54) Starfish Shine</option>
+                                                                        <option value="SMR55">(SMR55) Golden Priority</option>
+                                                                        <option value="SMR99">(SMR99) Samarinda - Agency-Incub</option>
+                                                                        <option value="SRG01">(SRG01) Z. Garevo Golden Krakatau</option>
+                                                                        <option value="SRI.MULYATI">(SRI.MULYATI) sri.mulyati</option>
+                                                                        <option value="SYAUQI.FAJRI">(SYAUQI.FAJRI) Syauqi Fajri</option>
+                                                                        <option value="TAMY.SARI">(TAMY.SARI) Tamy.Sari</option>
+                                                                        <option value="TGL01">(TGL01) Z. Blue Garevo Thunder Agency</option>
+                                                                        <option value="TGL02">(TGL02) Z. Blue Garevo Apache</option>
+                                                                        <option value="TGL03">(TGL03) Z. Blue Garevo Putra II</option>
+                                                                        <option value="TGL04">(TGL04) Z. Blue Garevo Bahari Star</option>
+                                                                        <option value="TGL05">(TGL05) Universe 23</option>
+                                                                        <option value="TGL06">(TGL06) Z. Blue Garevo Thunder I</option>
+                                                                        <option value="TGL07">(TGL07) Empire Berlian</option>
+                                                                        <option value="THERESIA.IMELDA">(THERESIA.IMELDA) Theresia.Imelda</option>
+                                                                        <option value="TLG01">(TLG01) Pegasus Winner</option>
+                                                                        <option value="TLG02">(TLG02) amaZone Maxxi</option>
+                                                                        <option value="TNG01">(TNG01) amaZone Great</option>
+                                                                        <option value="TNG02">(TNG02) amaZone Great 1</option>
+                                                                        <option value="TPI01">(TPI01) Z. Master Petra</option>
+                                                                        <option value="TPI02">(TPI02) Shining Star Bintan</option>
+                                                                        <option value="VIGNESWARI.SHANMUGAM">(VIGNESWARI.SHANMUGAM) Vigneswari Shanmugam</option>
+                                                                        <option value="W.ALEXANDER">(W.ALEXANDER) William.Alexander</option>
+                                                                        <option value="WAHYU.PAZA">(WAHYU.PAZA) WAHYU ADI PAZA</option>
+                                                                        <option value="WINARTO.AMIDJOJO">(WINARTO.AMIDJOJO) Winarto Amidjojo</option>
+                                                                        <option value="WNG89">(WNG89) WNGTest</option>
+                                                                        <option value="YENNY.OKTAVIANI">(YENNY.OKTAVIANI) yenny.oktaviani</option>
+                                                                        <option value="YG001">(YG001) Galaxy Yogyakarta 01</option>
+                                                                        <option value="YG002">(YG002) BASUNJAYA AGENCY</option>
+                                                                        <option value="YG003">(YG003) Galaxy Yogyakarta 02</option>
+                                                                        <option value="YG004">(YG004) Galaxy Yogyakarta 03</option>
+                                                                        <option value="YG005">(YG005) Galaxy Yogyakarta 04</option>
+                                                                        <option value="YOG01">(YOG01) Z. Blue Garevo Star Mataram</option>
+                                                                        <option value="YOG02">(YOG02) Z. Blue Garevo Moon Star</option>
+                                                                        <option value="YOG03">(YOG03) The Star</option>
+                                                                        <option value="YOG04">(YOG04) Shining Star</option>
+                                                                        <option value="YOG05">(YOG05) Starfish Blessing</option>
+                                                                        <option value="YOG06">(YOG06) Starfish Love</option>
+                                                                        <option value="YOG07">(YOG07) amaZone Great 3</option>
+                                                                        <option value="YOG08">(YOG08) amaZone Synergy 7</option>
+                                                                        <option value="YOG09">(YOG09) amaZone Great 5</option>
+                                                                        <option value="YOG10">(YOG10) amaZone Great 2</option>
+                                                                        <option value="YOG11">(YOG11) amaZone Great 6</option>
+                                                                        <option value="YOG12">(YOG12) Top Empire 4</option>
+                                                                        <option value="YOG13">(YOG13) Setva Esther 01</option>
+                                                                        <option value="YOG14">(YOG14) Setva Esther 02</option>
+                                                                        <option value="YOG15">(YOG15) Setva Arya Putera</option>
+                                                                        <option value="YOG16">(YOG16) Setva Arya Putera Dita</option>
+                                                                        <option value="YOG17">(YOG17) Setva Sentosa</option>
+                                                                        <option value="YOG18">(YOG18) amaZone Prime Future</option>
+                                                                        <option value="YOG19">(YOG19) Amazing</option>
+                                                                        <option value="YOG20">(YOG20) Amazing 01</option>
+                                                                        <option value="YOG21">(YOG21) Amazing 02</option>
+                                                                        <option value="YOG22">(YOG22) Amazing 03</option>
+                                                                        <option value="YOG23">(YOG23) Amazing 05</option>
+                                                                        <option value="YOG24">(YOG24) Amazing 06</option>
+                                                                        <option value="YOG25">(YOG25) Amazing 07</option>
+                                                                        <option value="YOG26">(YOG26) Amazing 08</option>
+                                                                        <option value="YOG27">(YOG27) Amazing 09</option>
+                                                                        <option value="YOG28">(YOG28) Amazing 10</option>
+                                                                        <option value="YOG29">(YOG29) Amazing 11</option>
+                                                                        <option value="YOG30">(YOG30) Amazing 12</option>
+                                                                        <option value="YOG31">(YOG31) Amazing 13</option>
+                                                                        <option value="YOG32">(YOG32) Setva Rajawali</option>
+                                                                        <option value="YOG33">(YOG33) Amazing 14</option>
+                                                                        <option value="YOG34">(YOG34) Amazing 15</option>
+                                                                        <option value="YOG35">(YOG35) Amazing 16</option>
+                                                                        <option value="YOG36">(YOG36) Amazing 17</option>
+                                                                        <option value="YOG37">(YOG37) Amazing 19</option>
+                                                                        <option value="YOG38">(YOG38) Setva Anugrah</option>
+                                                                        <option value="YOG39">(YOG39) Amazing 20</option>
+                                                                        <option value="YOG40">(YOG40) Amazing 21</option>
+                                                                        <option value="YOG45">(YOG45) Amazing 14</option>
+                                                                        <option value="YOG46">(YOG46) Vision Yogya</option>
+                                                                        <option value="YUNDWI.SARI">(YUNDWI.SARI) Yundwi Sari</option>
+                                                                        <option value="ZFFBD">(ZFFBD) ZFF Bandung</option>
+                                                                        <option value="ZFFJK">(ZFFJK) ZFF Jakarta</option>
+                                                                        <option value="ZFFMD">(ZFFMD) ZFF Medan</option>
+                                                                        <option value="ZFFMK">(ZFFMK) ZFF Makassar</option>
+                                                                        <option value="ZFFSM">(ZFFSM) ZFF Semarang</option>
+                                                                        <option value="ZUNIAR.PRIHATIN">(ZUNIAR.PRIHATIN) Zuniar Prihatin</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_15_" style="width: 8em; text-align: center; " type="text" value="" data-csp-rename="edit_16064_0_15_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <input name="cell_16064_0_16_" style="width: 8em; text-align: center; " type="text" value="" data-csp-rename="edit_16064_0_16_"/>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_17_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_17_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="C">(C) C</option>
+                                                                        <option value="CD">(CD) CD</option>
+                                                                        <option value="CS">(CS) CS</option>
+                                                                        <option value="DC">(DC) DC</option>
+                                                                        <option value="DIC">(DIC) DIC</option>
+                                                                        <option value="IC">(IC) IC</option>
+                                                                        <option value="ID">(ID) ID</option>
+                                                                        <option value="IDC">(IDC) IDC</option>
+                                                                        <option value="IDS">(IDS) IDS</option>
+                                                                        <option value="IS">(IS) IS</option>
+                                                                        <option value="ISC">(ISC) ISC</option>
+                                                                        <option value="ISD">(ISD) ISD</option>
+                                                                        <option value="PRECICIONIST">(PRECICIONIST) PRECICIONIST</option>
+                                                                        <option value="S">(S) S</option>
+                                                                        <option value="SC">(SC) SC</option>
+                                                                        <option value="SCD">(SCD) SCD</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_18_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_18_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="C">(C) C</option>
+                                                                        <option value="CD">(CD) CD</option>
+                                                                        <option value="CS">(CS) CS</option>
+                                                                        <option value="DC">(DC) DC</option>
+                                                                        <option value="DIC">(DIC) DIC</option>
+                                                                        <option value="IC">(IC) IC</option>
+                                                                        <option value="ID">(ID) ID</option>
+                                                                        <option value="IDC">(IDC) IDC</option>
+                                                                        <option value="IDS">(IDS) IDS</option>
+                                                                        <option value="IS">(IS) IS</option>
+                                                                        <option value="ISC">(ISC) ISC</option>
+                                                                        <option value="ISD">(ISD) ISD</option>
+                                                                        <option value="PRECICIONIST">(PRECICIONIST) PRECICIONIST</option>
+                                                                        <option value="S">(S) S</option>
+                                                                        <option value="SC">(SC) SC</option>
+                                                                        <option value="SCD">(SCD) SCD</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_19_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_19_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="CHARM">(CHARM) Charm</option>
+                                                                        <option value="NOBLE">(NOBLE) Noble</option>
+                                                                        <option value="SALLY">(SALLY) Sally</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_20_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_20_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="BELOW STANDARD">(BELOW STANDARD) Below Standard</option>
+                                                                        <option value="GOOD">(GOOD) Good</option>
+                                                                        <option value="STANDARD">(STANDARD) Standard</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_21_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_21_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="ACTIVE">(ACTIVE) Active</option>
+                                                                        <option value="PASSIVE">(PASSIVE) Passive</option>
+                                                                        <option value="STANDARD">(STANDARD) Standard</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_22_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_22_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="BELOW STANDARD">(BELOW STANDARD) Below Standard</option>
+                                                                        <option value="GOOD">(GOOD) Good</option>
+                                                                        <option value="STANDARD">(STANDARD) Standard</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_23_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_23_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="NEED DEVELOP">(NEED DEVELOP) Need Develop</option>
+                                                                        <option value="NOT RECOMMENDED">(NOT RECOMMENDED) Not Recommended</option>
+                                                                        <option value="RECOMMENDED">(RECOMMENDED) Recommended</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <span class="spanFilterValues" style="display:inline-block; overflow:hidden;">
+                                                                    <select name="cell_16064_0_24_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_24_">
+                                                                        <option value="" selected></option>
+                                                                        <option value="JH">(JH) Job Hunter</option>
+                                                                        <option value="MGM">(MGM) MGM</option>
+                                                                        <option value="MR">(MR) Media Recruiter</option>
+                                                                        <option value="SH">(SH) Self Hunter</option>
+                                                                    </select>
+                                                                </span>
+                                                            </td>
+                                                            <td class="webform_cell_style_607">
+                                                                <textarea name="cell_16064_0_25_" style="width: 8em; text-align: center; " data-csp-rename="edit_16064_0_25_"></textarea>
+                                                            </td>
+                                                            <td class="webform_cell_style_688">
+                                                                <input type="text" id="recruitedById" onChange="filterRecruitedBy()"/>
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="webform_cell_style_1032"></TD>
+                                                        </TR>
+                                                    </TABLE>
+                                                </TD>
+                                                <TD></TD>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD></TD>
+                                            </TR>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="webform_cell_style_605"></TD>
+                                                <TD COLSPAN=9>
+                                                    <DIV CLASS="TableMainHeader">
+                                                        <TABLE WIDTH=98% STYLE="position:absolute;top:0px">
+                                                            <TR>
+                                                                <TD WIDTH=50% STYLE="padding-top:10px" ALIGN=LEFT>Edit existing Recruitment Details</TD>
+                                                                <TD WIDTH=50% ALIGN=RIGHT STYLE="padding-top:5px">
+                                                                    <DIV CLASS="floatRight"/>
+                                                                </TD>
+                                                            </TR>
+                                                        </TABLE>
+                                                    </DIV>
+                                                    <TABLE CLASS="RowTable" ID="tblCfgPayeeRecruitmentEdit">
+                                                        <TR>
+                                                            <TD></td>
+                                                            <td class="webform_cell_style_688"></td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">
+Recruitment ID*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Effective Start Date*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Effective End Date*</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Hire Date</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruited By</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Referred By</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">User Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruitment Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Final Recommendation</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Recruitment PIC</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Business Title</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Medical Checkup</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Batch of Hire</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Development Manager</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">DESC(+)</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">DESC(-)</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Characteristic</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Profile</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">FA Type</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Attitude</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Activity</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Appearance</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Final Results</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Job Reference</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_1032">
+                                                                <DIV STYLE="width:150px">Job Reference Remark</DIV>
+                                                            </td>
+                                                            <td class="webform_cell_style_688"></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="webform_cell_style_1032"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_607"></td>
+                                                            <td class="webform_cell_style_688"></td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td class="webform_cell_style_1032"></TD>
+                                                        </TR>
+                                                    </TABLE>
+                                                </TD>
+                                                <TD></TD>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></td>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD></TD>
+                                            </TR>
+                                            <TR STYLE="display:none">
+                                                <TD></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                                <td class="webform_cell_style_688"></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="webform_cell_style_1032"></TD>
+                                                <TD COLSPAN=9 ID=confidential>
+                                                    <BR/>
+                                                    <BR/><INPUT TYPE=button" READONLY=" readonly" CLASS=" action_button" Value=" Save" data-csp-click-fn=" formSubmit"/><BR /><BR />Confidential</TD><TD><DIV ID=" output" /></TD>
+</TR>
+<TR>
+<TD></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></td> <td  class=" webform_cell_style_1032"></TD><TD></TD></TR></TABLE></TD><TD><HR /></TD></TR></TABLE></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_605"></TD>
+</TR>
+</TABLE>
+<TABLE ID=" LabelText" STYLE=" display:none">
+<TR>
+<TD></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_605"></TD>
+</TR>
+</TABLE>
+<TABLE ID=" tblPayeeId" STYLE=" display:none">
+<TR><TD></td> <td  class=" webform_cell_style_688">61028758</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">10/11/2012</td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_605"></TD>
+</TR>
+</TABLE>
+<TABLE ID=" tblWebForms" STYLE=" display:none">
+<TR><TD></td> <td  class=" webform_cell_style_688">10</td> <td  class=" webform_cell_style_688">License</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">5.00</td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">11</td> <td  class=" webform_cell_style_688">Hierarchy</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">2.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">12</td> <td  class=" webform_cell_style_688">Supplementary</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">7.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">13</td> <td  class=" webform_cell_style_688">Bank</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">8.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">23</td> <td  class=" webform_cell_style_688">Status</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">2.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">30</td> <td  class=" webform_cell_style_688">Tax Information</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">9.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">31</td> <td  class=" webform_cell_style_688">Recruitment</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">8.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">4</td> <td  class=" webform_cell_style_688">Basic Details</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">1.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">7</td> <td  class=" webform_cell_style_688">Exam and Education</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">3.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688">8</td> <td  class=" webform_cell_style_688">Previous Employment</td> <td  class=" webform_cell_style_688">_FV2</td> <td  class=" webform_cell_style_688">4.00</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_605"></TD>
+</TR>
+</TABLE>
+<TABLE ID=" tblCfgWebService" STYLE=" display:none">
+<TR><TD></td> <td  class=" webform_cell_style_688">zvaricentuat2indint</td> <td  class=" webform_cell_style_688">proxy.jsp</td> <td  class=" webform_cell_style_688">http://10.68.38.187/zvaricentuat1indrs/rest/distributors/recruitedby</td> <td  class=" webform_cell_style_688">http://10.68.38.187/zvaricentuat1indrs/rest/distributors/recruitment/byAgentId</td> <td  class=" webform_cell_style_688">http://10.68.38.187/zvaricentuat1indrs/rest/distributors/recruitment/byAgentName</td> <td  class=" webform_cell_style_688">http://10.68.38.187/zvaricentuat1indrs/rest/distributors/ValidationCheckStartDateNew</td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_605"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+
+
+<tr> <td  class=" webform_cell_style_688"></TD></TR></TABLE><TABLE id=" tblRead"  style=" display:none;"><TR><TD></td> <td  class=" webform_cell_style_688">ALVIN.BRAINNER</td> <td  class=" webform_cell_style_688">IT</td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td> <td  class=" webform_cell_style_688"></td></tr>
+
+				</table>
+				
+				<div class=" actions">
+					
+						<div class=" action_item">
+							<!--[if IE]><input type=" text" style=" display: none;" disabled=" disabled" size=" 1" /><![endif]-->
+							<input type=" hidden" id=" action_url_submit" value=" /zvaricentuat2indint/webforms/edit.do" />
+							<input type=" submit" id=" button_submit" class=" action_button" value=" Submit" />
+						</div>
+					
+					<div class=" action_item">
+						<input type=" hidden" id=" action_url_export" value=" /zvaricentuat2indint/webforms/export.do" />
+						<input type=" submit" id=" button_export" class=" action_button" value=" To Microsoft Excel (.xls)" />
+						<input type=" submit" id=" button_export_XLSX" class=" action_button" value=" To Microsoft Excel (.xlsx)" />
+					</div>
+					
+				</div>
+			</form>
+		</div>
+		
+		
+			<p class=" last_updated">Results last updated&nbsp;Nov 24, 2026 5:55 PM</p>
+		
+	
+</div>
+ 
+	</div>
+</div>
+</body>
+
+</html>
+
+	
+
+
